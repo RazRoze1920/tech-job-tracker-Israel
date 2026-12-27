@@ -4,26 +4,27 @@
   "location": "Israel",
   "include_student_and_graduate": true,
   "target_roles": [
-    "Software Development",
-    "Backend",
-    "Frontend",
-    "Fullstack",
-    "Mobile",
-    "AI/ML",
-    "Data Science",
-    "Algorithms",
-    "MLOps",
-    "Software Automation"
+    "Industrial Engineering and Management",
+    "Data Analyst",
+    "Business Analyst",
+    "Business Intelligence",
+    "PMO",
+    "Project Management",
+    "Operations",
+    "Supply Chain",
+    "Information Systems",
+    "Production Planning",
+    "Product Operations",
+    "Process Improvement",
+    "Planning and Control",
+    "Logistics",
+    "ERP Implementation"
   ],
   "excluded_roles": [
-    "Manual QA",
     "DevOps",
-    "Customer Success",
-    "Operations",
-    "Technical Support",
     "Sales",
     "Marketing",
     "HR",
-    "Finance"
+    "Software Development"
   ]
 }
