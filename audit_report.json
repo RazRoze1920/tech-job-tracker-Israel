@@ -1,30 +1,30 @@
 {
   "last_run": {
-    "timestamp": "2026-12-27T22:35:35.670402+00:00",
+    "timestamp": "2026-12-28T17:06:39.712236+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 292,
-      "failed_scrapes": 66,
+      "successful_scrapes": 298,
+      "failed_scrapes": 60,
       "scrape_methods": {
-        "ats_api": 23,
-        "html": 267,
-        "playwright": 2,
+        "ats_api": 25,
+        "html": 270,
+        "playwright": 3,
         "unknown": 0
       },
       "failure_breakdown": {
         "403": 25,
         "Network exception: ConnectionError": 5,
-        "SPA": 8,
+        "SPA": 6,
         "LinkedIn": 6,
-        "429": 9,
+        "429": 7,
         "Network exception: SSLError": 2,
         "HTTP error 247": 1,
-        "Timeout": 5,
         "HTTP error 400": 1,
+        "Timeout": 3,
         "404": 1,
-        "HTTP error 500": 1,
         "HTTP error 491": 1,
+        "HTTP error 500": 1,
         "HTTP error 502": 1
       },
       "broken_404": [
@@ -35,11 +35,11 @@
       ]
     },
     "filtering": {
-      "candidate_links_found": 498,
-      "unseen_candidates": 450,
+      "candidate_links_found": 500,
+      "unseen_candidates": 445,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 182,
-      "rejected_location_gate": 94,
+      "rejected_excessive_min_yoe": 180,
+      "rejected_location_gate": 102,
       "rejected_closed_posting": 2,
       "playwright_detail_fetch_cap_hits": 0
     },
@@ -77,12 +77,6 @@
     ],
     "yoe_rejected_sample": [
       {
-        "company": "AI21 Labs",
-        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-        "matched_phrase": "3+ years",
-        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-      },
-      {
         "company": "Alice (Formerly ActiveFence)",
         "title": "GenAI Security Researcher (UK)",
         "matched_phrase": "3+ years of",
@@ -105,6 +99,12 @@
         "title": "GenAI Security Researcher",
         "matched_phrase": "5+ years of hands-on",
         "url": "https://alice.io/positions/position-8c_47a"
+      },
+      {
+        "company": "AI21 Labs",
+        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+        "matched_phrase": "3+ years",
+        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
       }
     ],
     "spa_failures_sample": [
@@ -119,108 +119,68 @@
         "reason": "No job links found after rendering"
       },
       {
-        "company": "FLEX",
-        "url": "https://flextronics.wd1.myworkdayjobs.com/Careers?source=Flex_Career_Site",
-        "reason": "No job links found after rendering"
-      },
-      {
         "company": "Haat",
         "url": "https://careers.haat.delivery/open-positions",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Gavish",
-        "url": "https://gavish.com/careers/",
+        "company": "Kendago",
+        "url": "https://www.kendago.com/career/",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Ness",
+        "url": "https://www.ness-tech.co.il/careers/",
         "reason": "No job links found after rendering"
       }
     ],
     "ai": {
-      "batches_sent": 22,
+      "batches_sent": 21,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "intel",
-          "title": "Practical Engineering Student -  Kiryat Gat",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student----Kiryat-Gat_JR0281401",
-          "location": "Kiryat Gat, Israel",
-          "experience": "Student / Practical Engineering student with at least 1.5 years till graduation",
-          "text_snippet": "Job Details: Job Description: In this position, you will be working in the UPW (Ultra pure water) group in F28 facilities organization in Kiryat Gat, in order to verify systems are functioning well, performing all maintenance activities on the equipment and monitoring the equipment constantly. Systems activities include: Read and Rounds, coordination and management of activities, performance of repairs and advanced trouble shooting of equipment (which includes mechanical and electronic systems) and management of excursions based on RFC'S. Qualifications: You should be studying towards a Practi"
+          "company": "co-impact",
+          "title": "סטודנט/ית לשיווק",
+          "url": "https://co-impact.org.il/jobs/5747-2/",
+          "location": "Israel",
+          "experience": "Student marketing/analyst role with no prior experience specified",
+          "text_snippet": "סטודנט/ית לשיווק - קו אימפקט\nדלג לתוכן\nFacebook-f\nInstagram\nYoutube\nLinkedin\nEnglish\nالعربية\nטל: 04-8888974\nדוא\"ל: info@co-impact.org.il\nסטודנט/ית לשיווק\n#5747\nבמסגרת התפקיד\nהיכרות עם מערכות חיצוניות המשקפות את מצב שוק המזון\nריכוז נתונים למצגות שיווקיות אסטרטגיות\nניתוחים שוטפים להבנת זירת התחרות והפעילות המסחרית לפי קטגוריות\nשליפה וריכוז נתונים ממערכות פנימיות וחיצוניות\nבניית דו\"חות\nעלפי דרישה\nלקיחת חלק בניתוח מחקרי שוק וזיהוי מגמות וטרנדים\nפרוייקטים שוטפים על פי דרישה\nדרישות התפקיד\nהשכלה אקדמאית רלוונטית (מנהל עסקים, שיווק, כלכלה )\nאוריינטציה שיווקית וזיקה לעולמות ה-\nיכולת אנליטית\nאנגלית ברמה"
         },
         {
-          "company": "intel",
-          "title": "Industrial Waste Systems Practical Engineering Student Working in Shifts - Kiryat Gat",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Industrial-Waste-Systems-Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289427",
-          "location": "Kiryat Gat, Israel",
-          "experience": "Student / Practical Engineering student with at least 1.5 years till graduation",
-          "text_snippet": "Job Details: Job Description: In this position, you will be working in the LIWS (Liquid Industrial Waste Systems) area in corporate services organization in Kiryat Gat, in order to verify systems are functioning well, performing all maintenance activities on the equipment and monitoring the equipment constantly. Systems activities on the shift includes: Read and Rounds, coordination and management of activities, performance of repairs and advanced trouble shooting of equipment (which includes mechanical and electronic systems) and management of excursions based on RFC'S. You will be working in"
-        },
-        {
-          "company": "intel",
-          "title": "Practical Engineering Student Working in Shifts - Kiryat Gat",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289426",
-          "location": "Kiryat Gat, Israel",
-          "experience": "Student / Practical Engineering student with minimum 3 full semesters to graduation",
-          "text_snippet": "Job Details: Job Description: As part of your role you will be working in the gas and chemicals operation area, requested to verify systems are functioning well, perform all maintenance activities on the equipment and monitoring the equipment constantly. You will be working in shifts schedule. Systems activities on the shift includes: Read and Rounds, coordination and management of activities, performance of repairs and advanced trouble shooting of equipment (which includes mechanical and electronic systems) and management of excursions based on RFC'S. Qualifications: Minimum requirements • Yo"
-        },
-        {
-          "company": "intel",
-          "title": "Practical Engineering Student for Intel Kiryat Gat",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289554",
-          "location": "Kiryat Gat",
-          "experience": "Practical Engineering Student intern role",
-          "text_snippet": "Job Details: Job Description: The Role and Impact As a Manufacturing Technician Intern, you will play a vital role in supporting our manufacturing operations. In this position, you will perform equipment setup, monitor production processes, and conduct quality checks to ensure optimal performance. Your contributions will help troubleshoot machinery, optimize production efficiency, and maintain compliance with safety and quality standards, making a direct impact on meeting output goals and driving innovation in semiconductor manufacturing. Business group This role is part of Intel Foundry, a dy"
+          "company": "ICL Group",
+          "title": "מהנדס/ת אחזקה למפעל הדשנים באתר רותם",
+          "url": "https://careers.icl-group.com/job/Dimona-%D7%9E%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%90%D7%97%D7%96%D7%A7%D7%94-%D7%9C%D7%9E%D7%A4%D7%A2%D7%9C-%D7%94%D7%93%D7%A9%D7%A0%D7%99%D7%9D-%D7%91%D7%90%D7%AA%D7%A8-%D7%A8%D7%95%D7%AA%D7%9D/1377381957/",
+          "location": "Dimona, Israel",
+          "experience": "B.Sc. in Mechanical Engineering required; maintenance experience is preferred but not strictly mandated as a high minimum years requirement.",
+          "text_snippet": "מהנדס/ת אחזקה למפעל הדשנים באתר רותם פרטי משימה | ICL Group\nהמשך השימוש והניווט באתר אינטרנט זה מהווה הסכמה מצדך לשימוש בקובצי Cookie.\nסגור\nדלג לתוכן הראשי\nמי אנחנו\nתהליך הגיוס שלנו\nאתר החברה\nDeutsch (Deutschland)\nEnglish (United Kingdom)\nEnglish (United States)\nEspañol (España)\nFrançais (France)\nעִבְרִית (יִשְׂרָאֵל)\nPortuguês (Brasil)\nהצג פרופיל\nהתחברות עובדים\nמי אנחנו\nתהליך הגיוס שלנו\nאתר החברה\nDeutsch (Deutschland)\nEnglish (United Kingdom)\nEnglish (United States)\nEspañol (España)\nFrançais (France)\nעִבְרִית (יִשְׂרָאֵל)\nPortuguês (Brasil)\nהצג פרופיל\nהתחברות עובדים\nDeutsch (Deutschland)\nEngl"
         },
         {
           "company": "intel",
           "title": "People and Training Programs Support Student - Kiryat Gat",
           "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071",
-          "location": "Kiryat Gat",
-          "experience": "Student role requiring 1.5 years left till graduation",
-          "text_snippet": "Job Details:\nJob Description:\nAs part of the job, you will be requested to support the initiation, management and tracking of facilities organization's people and training programs in Kiryat Gat - including: Hiring and integration of new EEs, training programs, employees development programs, fun events, movies creation, HC reports analysis and more.\nJob will require working with techs, engineers and managers as well as managing good interfaces with HR, finance partners and others.\nQualifications:\nYou should be a student for M.B.A. or a MA degree in Organizational Consulting Studies or equival"
+          "location": "Kiryat Gat, Israel",
+          "experience": "Student position requiring 1.5 years left till graduation.",
+          "text_snippet": "Job Details: Job Description: As part of the job, you will be requested to support the initiation, management and tracking of facilities organization's people and training programs in Kiryat Gat - including: Hiring and integration of new EEs, training programs, employees development programs, fun events, movies creation, HC reports analysis and more. Job will require working with techs, engineers and managers as well as managing good interfaces with HR, finance partners and others. Qualifications: You should be a student for M.B.A. or a MA degree in Organizational Consulting Studies or equival"
         },
         {
-          "company": "intel",
-          "title": "Practical Engineering Student for Mechanical Team – Kiryat Gat",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Mechanical-Team---Kiryat-Gat_JR0290256",
-          "location": "Kiryat Gat",
-          "experience": "Practical Engineering student role",
-          "text_snippet": "Job Details: Job Description: In this position, you will be working in one of the Mechanical areas at the facilities organization in Kiryat Gat in order to verify systems are functioning well, performing all maintenance activities on the equipment and monitoring the equipment constantly. Systems activities on the shift includes: Read and Rounds, coordination and management of activities, performance of repairs and advanced trouble shooting of equipment (which includes mechanical and electronic systems) and management of excursions based on RFC'S. You will be working in shifts schedule. Qualifi"
+          "company": "Mobileye",
+          "title": "NOC Service Analyst (Student Position)",
+          "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
+          "location": "Jerusalem, Israel",
+          "experience": "Student position with no prior experience required",
+          "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve"
         },
         {
-          "company": "PlainID",
-          "title": "Operations and Employee Experience Specialist",
-          "url": "https://www.plainid.com/careers/operations-and-employee-experience-specialist.16.07B",
-          "location": "Tel Aviv-Yafo, Israel",
-          "experience": "Entry-level to hands-on specialist role without rigid high-year requirements.",
-          "text_snippet": "We're looking for an energetic, hands-on Operations & Employee Experience Specialist to be the beating heart of our office and the go-to person who makes sure everything — and everyone — runs smoothly. This role blends day-to-day office management with a genuine passion for creating a great workplace culture. You'll be the person employees turn to, the one who anticipates needs before they arise, and the driving force behind a warm, organized, and fun work environment. Responsibilities…"
-        },
-        {
-          "company": "Similarweb",
-          "title": "Finance Operation specialist",
-          "url": "https://job-boards.greenhouse.io/similarweb/jobs/8330601",
-          "location": "Tel Aviv-Yafo, Israel",
-          "experience": "Entry-friendly Bachelor's degree role",
-          "text_snippet": "Job Application for Finance Operation specialist at Similarweb\nBack to jobs\nFinance Operation specialist\nTel Aviv-Yafo, Israel\nApply\nAt Similarweb, we are revolutionizing the way businesses interact with the digital world by revealing to them everything that happens online.\nOur unique data and solutions empower thousands of customers globally, including industry giants like Google, eBay, and Adidas, to make game-changing decisions that drive their digital strategies.\nIn 2021, we went public on the New York Stock Exchange, and we continue to reach new heights! Come work alongside Similarwebbers"
-        },
-        {
-          "company": "Guesty",
-          "title": "Customer Experience Payments Operations Specialist - Temporary Position Israel",
-          "url": "https://www.guesty.com/careers-open-positions/co/israel/0E.57B/payments-operations-specialist-temporary-position/",
-          "location": "Israel",
-          "experience": "Temporary position for Payments Operations Specialist accepting general applicants without rigid senior requirements.",
-          "text_snippet": "Guesty is the all-in-one platform helping hospitality businesses around the world automate, optimize, and scale their operations. We’re a fast-growing global startup that’s transforming how the industry works — from guest experience to business growth.\nWith a powerful suite of features and integrations with 150+ industry partners — including Airbnb, Vrbo,\nBooking.com\n, Expedia, Google Travel, and many more — Guesty empowers property managers to deliver top-tier guest experiences while running more efficient, data-driven operations.\nWe’re proud to have over 900+ team members across 16 countries"
+          "company": "Logica-it",
+          "title": "מפתח/ת תוכנה",
+          "url": "https://logica-it.com/jobs/22148308/",
+          "location": "ירושלים",
+          "experience": "Accepts students from 2nd year onwards or relevant background without a strict multi-year experience minimum.",
+          "text_snippet": "הזדמנות להצטרף לתפקיד מפתח תוכנה העוסק בפיתוח ובפתרונות מידע ונתונים.\nמה בתפקיד?\nפיתוח תוכנה ויישום פתרונות בתחום מערכות המידע.\nעבודה עם נתונים, דוחות וכלי BI.\nתכנון ובנייה של תהליכי ETL ומודלים אנליטיים.\nדרישות חובה\nניסיון עדכני בתפקיד מפתח תוכנה, מהנדס/ת תוכנה, מתכנת/ת, מפתח/ת אפליקציות או תוכניתן/ית.\nלימודים אקדמיים לתואר ראשון במדעי המחשב או בהנדסת תוכנה, החל משנה ב׳ ומעלה, או הכשרה טכנולוגית שקולה.\nאפשרות להכרה גם בתואר רלוונטי אחר, הנדסאות מחשבים או טכנולוגיה, קורסים מתקדמים במערכות מידע או ניסיון טכנולוגי ביחידה טכנולוגית.\nיתרון משמעותי\nניסיון בכתיבת שאילתות SQL ובאופטימיזציית ביצועים.\n"
         }
       ],
       "rejected_sample": [
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-          "location": "Tel Aviv",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years"
-        },
         {
           "company": "Alice (Formerly ActiveFence)",
           "title": "GenAI Security Researcher (UK)",
@@ -252,6 +212,14 @@
           "location": "Ramat Gan",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+        },
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+          "location": "Tel Aviv",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years"
         },
         {
           "company": "apple",
@@ -294,113 +262,13 @@
           "reason": "Minimum YOE exceeds 2: 5+ years of"
         }
       ],
-      "final_approved_count": 8
+      "final_approved_count": 5
     },
-    "demoted_false_positives": [
-      {
-        "company": "intel",
-        "title": "People and Training Programs Support Student - Kiryat Gat",
-        "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071",
-        "location": "Kiryat Gat",
-        "experience": "Student role requiring 1.5 years left till graduation",
-        "text_snippet": "Job Details:\nJob Description:\nAs part of the job, you will be requested to support the initiation, management and tracking of facilities organization's people and training programs in Kiryat Gat - including: Hiring and integration of new EEs, training programs, employees development programs, fun events, movies creation, HC reports analysis and more.\nJob will require working with techs, engineers and managers as well as managing good interfaces with HR, finance partners and others.\nQualifications:\nYou should be a student for M.B.A. or a MA degree in Organizational Consulting Studies or equival",
-        "reason": "Matches target roles (Information Systems / HR / Training Programs Support student), location (Israel), and 0-2 YOE range.",
-        "failed_checks": [
-          "is_single_specific_job"
-        ]
-      }
-    ],
-    "conclusions": "ריצת הזחילה מציגה אחוז הצלחה סביר בגירוד אתרים (292 מתוך 358 חברות), אך סובלת מצווארי בקבוק משמעותיים: 66 כישלונות בגירוד (מתוכם 25 שגיאות 403 ו-9 שגיאות 429) וכן 5 נפילות מסוג SPA המעידות על אתרים הדורשים רינדור מתקדם. בנוסף, מסנני המיקום והניסיון דחו משרות רבות (כגון 182 בגין דרישת מינימום ניסיון ו-94 בשל שער מיקום), מה שמצביע על כך שחלק מהסינונים המוקדמים אינם מדויקים מספיק ותוקעים משרות רלוונטיות או גורמים לזיהוי שגוי של מיקומים (כפי שנראה בדגימות שגויות שכללו את לונדון או ניו ג'רזי).",
-    "recommendations": [
-      "טיפול בשגיאות 403 ו-429: יש ליישם מנגנון השהיה (Rate Limiting) והחלפת כתובות IP או פרוקסי (Proxies) כדי לצמצם את חסימות ה-WAF וקודים 403/429 המונעים גירוד מ-66 חברות.",
-      "שיפור הטיפול באתרי SPA: מתוך 5 כשלונות SPA בדגימה (כמו Amazon ו-Elbit), מומלץ להרחיב ולהאיץ את השימוש ב-Playwright עבור אתרים דינמיים כדי למנוע אובדן משרות פוטנציאליות.",
-      "חידוד מסנן המיקום (Location Gate): נמצאו בדגימת הדחייה משרות בחו\"ל (לונדון, ניו ג'רזי) ודפי מידע כלליים של EY ו-Intuit; יש לעדכן את הלוגיקה כך שתפסול משרות שאינן פיזית בישראל כבר בשלב המוקדם כדי למנוע עומס מיותר.",
-      "בדיקת שגיאות 404 וקישורים שבורים: חברת Papaya Global החזירה שגיאת 404, ויש להוסיף מנגנון התראות אועדכון אוטומטי לקישורי קריירה שבורים."
-    ],
-    "second_judge": [
-      {
-        "job_index": 1,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Matches target roles (Industrial Engineering and Management / student), location (Israel), and 0-2 YOE range for students."
-      },
-      {
-        "job_index": 2,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Matches target roles (Operations / student), location (Israel), and 0-2 YOE range for students."
-      },
-      {
-        "job_index": 3,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Matches target roles (Operations / student), location (Israel), and 0-2 YOE range for students."
-      },
-      {
-        "job_index": 4,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Matches target roles (Industrial Engineering / student), location (Israel), and 0-2 YOE range for students."
-      },
-      {
-        "job_index": 5,
-        "is_single_specific_Job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Matches target roles (Information Systems / HR / Training Programs Support student), location (Israel), and 0-2 YOE range."
-      },
-      {
-        "job_index": 6,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Matches target roles (Mechanical / Production Planning student), location (Israel), and 0-2 YOE range."
-      },
-      {
-        "job_index": 7,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Matches target roles (Operations), location (Israel), and entry-level requirements."
-      },
-      {
-        "job_index": 8,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Matches target roles (Business Intelligence / Business Analyst / Finance Operation), location (Israel), and entry-level requirements."
-      },
-      {
-        "job_index": 9,
-        "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Matches target roles (Customer Success / Operations), location (Israel), and entry-level temporary requirements."
-      }
-    ],
-    "audit_status": "completed"
+    "demoted_false_positives": [],
+    "conclusions": "",
+    "recommendations": [],
+    "audit_status": "error",
+    "audit_error": "RuntimeError: Gemini API unavailable after maximum retries."
   },
   "runs": [
     {
@@ -1648,6 +1516,277 @@
         }
       ],
       "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-28T17:06:39.712236+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 298,
+        "failed_scrapes": 60,
+        "scrape_methods": {
+          "ats_api": 25,
+          "html": 270,
+          "playwright": 3,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 25,
+          "Network exception: ConnectionError": 5,
+          "SPA": 6,
+          "LinkedIn": 6,
+          "429": 7,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "Timeout": 3,
+          "404": 1,
+          "HTTP error 491": 1,
+          "HTTP error 500": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": [
+          {
+            "name": "Papaya Global",
+            "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 500,
+        "unseen_candidates": 445,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 180,
+        "rejected_location_gate": 102,
+        "rejected_closed_posting": 2,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "Buildots",
+          "title": "Schedule Integration Specialist Full-time London, UK Read more",
+          "page_location": "London, GB",
+          "url": "https://buildots.com/careers/E7.67A/"
+        },
+        {
+          "company": "Connecteam",
+          "title": "Business Operations Specialist",
+          "page_location": "New Jersey, USA",
+          "url": "https://connecteam.com/careers/6286161004"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        },
+        {
+          "company": "Fullpath",
+          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
+          "page_location": "Location Type (from Google maps) / Country/Region",
+          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
+        },
+        {
+          "company": "intuit",
+          "title": "Hiring Process",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/hiring-process/"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher",
+          "matched_phrase": "5+ years of hands-on",
+          "url": "https://alice.io/positions/position-8c_47a"
+        },
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Kendago",
+          "url": "https://www.kendago.com/career/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Ness",
+          "url": "https://www.ness-tech.co.il/careers/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 21,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "co-impact",
+            "title": "סטודנט/ית לשיווק",
+            "url": "https://co-impact.org.il/jobs/5747-2/",
+            "location": "Israel",
+            "experience": "Student marketing/analyst role with no prior experience specified",
+            "text_snippet": "סטודנט/ית לשיווק - קו אימפקט\nדלג לתוכן\nFacebook-f\nInstagram\nYoutube\nLinkedin\nEnglish\nالعربية\nטל: 04-8888974\nדוא\"ל: info@co-impact.org.il\nסטודנט/ית לשיווק\n#5747\nבמסגרת התפקיד\nהיכרות עם מערכות חיצוניות המשקפות את מצב שוק המזון\nריכוז נתונים למצגות שיווקיות אסטרטגיות\nניתוחים שוטפים להבנת זירת התחרות והפעילות המסחרית לפי קטגוריות\nשליפה וריכוז נתונים ממערכות פנימיות וחיצוניות\nבניית דו\"חות\nעלפי דרישה\nלקיחת חלק בניתוח מחקרי שוק וזיהוי מגמות וטרנדים\nפרוייקטים שוטפים על פי דרישה\nדרישות התפקיד\nהשכלה אקדמאית רלוונטית (מנהל עסקים, שיווק, כלכלה )\nאוריינטציה שיווקית וזיקה לעולמות ה-\nיכולת אנליטית\nאנגלית ברמה"
+          },
+          {
+            "company": "ICL Group",
+            "title": "מהנדס/ת אחזקה למפעל הדשנים באתר רותם",
+            "url": "https://careers.icl-group.com/job/Dimona-%D7%9E%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%90%D7%97%D7%96%D7%A7%D7%94-%D7%9C%D7%9E%D7%A4%D7%A2%D7%9C-%D7%94%D7%93%D7%A9%D7%A0%D7%99%D7%9D-%D7%91%D7%90%D7%AA%D7%A8-%D7%A8%D7%95%D7%AA%D7%9D/1377381957/",
+            "location": "Dimona, Israel",
+            "experience": "B.Sc. in Mechanical Engineering required; maintenance experience is preferred but not strictly mandated as a high minimum years requirement.",
+            "text_snippet": "מהנדס/ת אחזקה למפעל הדשנים באתר רותם פרטי משימה | ICL Group\nהמשך השימוש והניווט באתר אינטרנט זה מהווה הסכמה מצדך לשימוש בקובצי Cookie.\nסגור\nדלג לתוכן הראשי\nמי אנחנו\nתהליך הגיוס שלנו\nאתר החברה\nDeutsch (Deutschland)\nEnglish (United Kingdom)\nEnglish (United States)\nEspañol (España)\nFrançais (France)\nעִבְרִית (יִשְׂרָאֵל)\nPortuguês (Brasil)\nהצג פרופיל\nהתחברות עובדים\nמי אנחנו\nתהליך הגיוס שלנו\nאתר החברה\nDeutsch (Deutschland)\nEnglish (United Kingdom)\nEnglish (United States)\nEspañol (España)\nFrançais (France)\nעִבְרִית (יִשְׂרָאֵל)\nPortuguês (Brasil)\nהצג פרופיל\nהתחברות עובדים\nDeutsch (Deutschland)\nEngl"
+          },
+          {
+            "company": "intel",
+            "title": "People and Training Programs Support Student - Kiryat Gat",
+            "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071",
+            "location": "Kiryat Gat, Israel",
+            "experience": "Student position requiring 1.5 years left till graduation.",
+            "text_snippet": "Job Details: Job Description: As part of the job, you will be requested to support the initiation, management and tracking of facilities organization's people and training programs in Kiryat Gat - including: Hiring and integration of new EEs, training programs, employees development programs, fun events, movies creation, HC reports analysis and more. Job will require working with techs, engineers and managers as well as managing good interfaces with HR, finance partners and others. Qualifications: You should be a student for M.B.A. or a MA degree in Organizational Consulting Studies or equival"
+          },
+          {
+            "company": "Mobileye",
+            "title": "NOC Service Analyst (Student Position)",
+            "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
+            "location": "Jerusalem, Israel",
+            "experience": "Student position with no prior experience required",
+            "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve"
+          },
+          {
+            "company": "Logica-it",
+            "title": "מפתח/ת תוכנה",
+            "url": "https://logica-it.com/jobs/22148308/",
+            "location": "ירושלים",
+            "experience": "Accepts students from 2nd year onwards or relevant background without a strict multi-year experience minimum.",
+            "text_snippet": "הזדמנות להצטרף לתפקיד מפתח תוכנה העוסק בפיתוח ובפתרונות מידע ונתונים.\nמה בתפקיד?\nפיתוח תוכנה ויישום פתרונות בתחום מערכות המידע.\nעבודה עם נתונים, דוחות וכלי BI.\nתכנון ובנייה של תהליכי ETL ומודלים אנליטיים.\nדרישות חובה\nניסיון עדכני בתפקיד מפתח תוכנה, מהנדס/ת תוכנה, מתכנת/ת, מפתח/ת אפליקציות או תוכניתן/ית.\nלימודים אקדמיים לתואר ראשון במדעי המחשב או בהנדסת תוכנה, החל משנה ב׳ ומעלה, או הכשרה טכנולוגית שקולה.\nאפשרות להכרה גם בתואר רלוונטי אחר, הנדסאות מחשבים או טכנולוגיה, קורסים מתקדמים במערכות מידע או ניסיון טכנולוגי ביחידה טכנולוגית.\nיתרון משמעותי\nניסיון בכתיבת שאילתות SQL ובאופטימיזציית ביצועים.\n"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher",
+            "url": "https://alice.io/positions/position-8c_47a",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Machine Learning Data Researcher - Q",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          }
+        ],
+        "final_approved_count": 5
+      },
+      "demoted_false_positives": [],
+      "conclusions": "",
+      "recommendations": [],
+      "audit_status": "error",
+      "audit_error": "RuntimeError: Gemini API unavailable after maximum retries."
     }
   ]
 }
