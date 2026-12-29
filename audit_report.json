@@ -1,51 +1,45 @@
 {
   "last_run": {
-    "timestamp": "2026-12-29T02:09:09.005036+00:00",
+    "timestamp": "2026-12-29T15:25:09.782226+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 295,
-      "failed_scrapes": 63,
+      "successful_scrapes": 276,
+      "failed_scrapes": 82,
       "scrape_methods": {
-        "ats_api": 23,
-        "html": 268,
-        "playwright": 4,
+        "ats_api": 25,
+        "html": 249,
+        "playwright": 2,
         "unknown": 0
       },
       "failure_breakdown": {
-        "403": 25,
-        "SPA": 7,
+        "403": 26,
+        "SPA": 24,
         "Network exception: ConnectionError": 5,
-        "429": 9,
         "LinkedIn": 6,
         "Network exception: SSLError": 2,
+        "429": 9,
         "HTTP error 247": 1,
         "HTTP error 400": 1,
-        "Timeout": 4,
-        "404": 1,
+        "Timeout": 6,
         "HTTP error 491": 1,
         "HTTP error 502": 1
       },
-      "broken_404": [
-        {
-          "name": "Papaya Global",
-          "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz"
-        }
-      ]
+      "broken_404": []
     },
     "filtering": {
-      "candidate_links_found": 484,
-      "unseen_candidates": 430,
+      "candidate_links_found": 431,
+      "unseen_candidates": 374,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 178,
-      "rejected_location_gate": 93,
+      "rejected_excessive_min_yoe": 151,
+      "rejected_location_gate": 92,
       "rejected_closed_posting": 2,
-      "playwright_detail_fetch_cap_hits": 0
+      "playwright_detail_fetch_cap_hits": 1
     },
     "location_rejected_sample": [
       {
         "company": "Buildots",
-        "title": "Schedule Integration Specialist Full-time London, UK Read more",
+        "title": "Digital Construction Specialist Full-time London, UK Read more",
         "page_location": "London, GB",
         "url": "https://buildots.com/careers/E7.67A/"
       },
@@ -62,25 +56,19 @@
         "url": "https://www.ey.com/en_gl/careers/ai"
       },
       {
-        "company": "Fullpath",
-        "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
-        "page_location": "Location Type (from Google maps) / Country/Region",
-        "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
-      },
-      {
         "company": "intuit",
         "title": "Hiring Process",
         "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
         "url": "https://www.intuit.com/careers/hiring-process/"
+      },
+      {
+        "company": "intuit",
+        "title": "Software Engineering",
+        "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+        "url": "https://www.intuit.com/careers/teams/software-engineering/"
       }
     ],
     "yoe_rejected_sample": [
-      {
-        "company": "AI21 Labs",
-        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-        "matched_phrase": "3+ years",
-        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-      },
       {
         "company": "Alice (Formerly ActiveFence)",
         "title": "GenAI Security Researcher (UK)",
@@ -104,6 +92,12 @@
         "title": "GenAI Security Researcher",
         "matched_phrase": "5+ years of hands-on",
         "url": "https://alice.io/positions/position-8c_47a"
+      },
+      {
+        "company": "AI21 Labs",
+        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+        "matched_phrase": "3+ years",
+        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
       }
     ],
     "spa_failures_sample": [
@@ -113,73 +107,57 @@
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Elbit Systems Ltd",
-        "url": "https://elbitsystemscareer.com/jobs/",
+        "company": "Amarel",
+        "url": "https://www.amarel.net/careers1/",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Haat",
-        "url": "https://careers.haat.delivery/open-positions",
+        "company": "Bringup",
+        "url": "https://bringup.io/come-work-with-us/",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Gavish",
-        "url": "https://gavish.com/careers/",
+        "company": "Cato Networks",
+        "url": "https://www.catonetworks.com/careers/",
         "reason": "No job links found after rendering"
       },
       {
-        "company": "Kendago",
-        "url": "https://www.kendago.com/career/",
+        "company": "co-impact",
+        "url": "https://co-impact.org.il/%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%99%D7%9D/",
         "reason": "No job links found after rendering"
       }
     ],
     "ai": {
-      "batches_sent": 20,
+      "batches_sent": 17,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "Aman Group",
-          "title": "אחראי/ת פרויקט PMO",
-          "url": "https://www.aman.co.il/careers/%d7%94%d7%a0%d7%93%d7%a1%d7%94-%d7%95%d7%aa%d7%a2%d7%a9%d7%99%d7%99%d7%94-%d7%9b%d7%91%d7%93%d7%94/%d7%90%d7%97%d7%a8%d7%90%d7%99-%d7%aa-%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98-pmo/",
-          "location": "ירושלים",
-          "experience": "Not specified; entry-level PMO role with technological background.",
-          "text_snippet": "לחטיבה טכנולוגית האחראית על שילוב יכולות בינה מלאכותית (AI) בתהליכים עסקיים ופיתוח פתרונות טכנולוגיים לדרישות מורכבות, דרוש/ה PMO בעל/ת רקע טכנולוגי וראייה מערכתית, לסיוע בניהול השוטף של פעילות החטיבה, בתכנון, בתיאום ובבקרה אחר ביצוע המשימות והפרויקטים."
+          "company": "intel",
+          "title": "Yield Data Analysis Engineer",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Yield-Data-Analysis-Engineer_JR0290319-1",
+          "location": "Kiryat Gat, Israel",
+          "experience": "0-2 years of hands-on experience",
+          "text_snippet": "Job Details:\nJob Description:\nAs a Yield\nData\nAnalysis Engineer, you will play a crucial role in driving advancements in yield improvement and product reliability.\nYour day-to-day responsibilities will involve conducting comprehensive yield and failure analysis to identify root causes and develop innovative solutions to enhance manufacturing processes.\nUsing statistical tools and advanced analytical techniques, you will contribute to improving wafer-level yields for products in development and high-volume manufacturing phases, ensuring operational excellence and efficiency.\nKey Responsibilitie"
         },
         {
-          "company": "Earnix",
-          "title": "Automation Engineer - Student Position Ramat Gan, Israel",
-          "url": "https://earnix.com/career/fd.573/automation-engineer-student-position/",
-          "location": "Ramat Gan",
-          "experience": "Student position requiring 0-2 YOE",
-          "text_snippet": "Automation Engineer - Student Position | Earnix\nSearch\nSearch\nEarnix\nToggle Navigation\nWhy Earnix?\nToggle Navigation\nWhat We Enable\nInnovative Operations\nPricing and Rating Excellence\nDynamic Decisioning\nCustomer Engagement\nIntelligent IT\nHow We Do It\nOur Technology\nAIOS\nOur Analytics\nApproach & Impact\nResearch & Innovation\nTrust Center\nFeatured Post\nTurn Every Insurance Customer Interaction into Smarter Decisions\nProducts\nToggle Navigation\nProducts\nEnterprise Rating Engine\nPricing\nUnderwriting\nCustomer Engagement\nFeatured Capabilities\nEarnix Copilot\nFiling Accelerator\nEarnix Price-It for Guid"
-        },
-        {
-          "company": "IBM",
-          "title": "Research LLM Adapters for Agentic Workflows- MSC/PHD Student Position- Research Lab Internship Be'Er Sheva, IL",
-          "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=141838&source=WEB_Search_NA",
-          "location": "Be'Er Sheva, Israel",
-          "experience": "MSC/PHD Student Position",
-          "text_snippet": "At IBM Research, you will work alongside experienced researchers on real technological challenges at the cutting edge of AI. You'll gain hands-on experience, build in-demand technical and professional skills, and contribute to meaningful projects in a collaborative, team-based environment.\n\n We are seeking a student to join the IBM Research lab in Beer Sheva and help us build the next generation of AI: Granite Switch. Build AI models like you build software.\n\n Our work is open source: [1] https://github.com/generative-computing/granite-switch\n\n In this role, you will train and evaluate LLM ada"
-        },
-        {
-          "company": "Medtronic",
-          "title": "Calibration Technician and Quality Control Inspector",
-          "url": "https://medtronic.wd1.myworkdayjobs.com/he-IL/MedtronicCareers/job/Jerusalem-Jerusalem-Israel/Calibration-Technician-and-Quality-Control-Inspector_R84053-2?redirect=/en-US/MedtronicCareers/&locationCountry=084562884af243748dad7c84c304d89a",
+          "company": "Mobileye",
+          "title": "Production Worker",
+          "url": "https://jobs.eu.lever.co/mobileye/9d4bd6c6-0545-46d9-ae8e-9cac047c5063",
           "location": "Jerusalem, Israel",
-          "experience": "Practical Engineering diploma or equivalent technical qualification, accepts entry-level / previous experience.",
-          "text_snippet": "ב-Medtronic תהיה לך אפשרות להתחיל קריירה לכל החיים של חקר וחדשנות, תוך סיוע בקידום גישה לשירותי בריאות ושוויון לכולם. ההובלה שלך תהיה מתוך מטרה, תוך שבירת מחסומים לחדשנות בעולם מחובר יותר ובעל חמלה גדולה יותר. יום בחיים The Quality function at Medtronic's Jerusalem site supports product quality and compliance through equipment calibration, incoming material inspection, and product release activities. This is a full-time, onsite position based in Jerusalem, Israel. No travel is required. As a Calibration Technician and Quality Control Inspector, you will ensure measuring equipment is calibrated"
+          "experience": "Entry level / production worker role requiring precision and mechanics knowledge, no minimum years of experience stated.",
+          "text_snippet": "The NPI team of the IMS operations department works on transferring products from NPI to mass production alongside the local on-site production.\nThe team is looking for a driven and motivated Production worker to support the teams production activity.\n\\n\nWhat will your job look like?\nRunning circuit boards on testers and diagnosing board failures.\nMechanical units assembling.\nProduct packaging.\nAll you need is:\nDeep knowledge in SolidWorks and mechanics designs.\nPrecision and thoroughness.\nWillingness to work overtime when necessary.\nGood interpersonal skills and teamwork.\nNice to have:\nPrevio"
+        },
+        {
+          "company": "Guesty",
+          "title": "Product Data Scientist - Product Builder Israel",
+          "url": "https://www.guesty.com/careers-open-positions/co/israel/08.774/data-scientist-product-builder/",
+          "location": "Israel",
+          "experience": "Not specified for senior level, matches product data science role in Israel",
+          "text_snippet": "About Guesty\nGuesty is the all-in-one platform helping hospitality businesses around the world automate, optimize, and scale their operations. We’re a fast-growing global startup that’s transforming how the industry works — from guest experience to business growth.\nWith a powerful suite of features and integrations with 150+ industry partners — including Airbnb, Vrbo, Booking.com, Expedia, Google Travel, and many more — Guesty empowers property managers to deliver top-tier guest experiences while running more efficient, data-driven operations.\nWe’re proud to have over 900+ team members across "
         }
       ],
       "rejected_sample": [
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-          "location": "Tel Aviv",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years"
-        },
         {
           "company": "Alice (Formerly ActiveFence)",
           "title": "GenAI Security Researcher (UK)",
@@ -213,6 +191,22 @@
           "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
         },
         {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+          "location": "Tel Aviv",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years"
+        },
+        {
+          "company": "apple",
+          "title": "CAD Software Developer Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR",
+          "location": "Israel",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 7+ years of"
+        },
+        {
           "company": "apple",
           "title": "Firmware Bluetooth Engineer",
           "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
@@ -243,49 +237,29 @@
           "location": "Haifa",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years of"
-        },
-        {
-          "company": "apple",
-          "title": "BT MAC System Engineer",
-          "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
-          "location": "Herzliya",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 5+ years of"
         }
       ],
       "final_approved_count": 2
     },
     "demoted_false_positives": [
       {
-        "company": "Earnix",
-        "title": "Automation Engineer - Student Position Ramat Gan, Israel",
-        "url": "https://earnix.com/career/fd.573/automation-engineer-student-position/",
-        "location": "Ramat Gan",
-        "experience": "Student position requiring 0-2 YOE",
-        "text_snippet": "Automation Engineer - Student Position | Earnix\nSearch\nSearch\nEarnix\nToggle Navigation\nWhy Earnix?\nToggle Navigation\nWhat We Enable\nInnovative Operations\nPricing and Rating Excellence\nDynamic Decisioning\nCustomer Engagement\nIntelligent IT\nHow We Do It\nOur Technology\nAIOS\nOur Analytics\nApproach & Impact\nResearch & Innovation\nTrust Center\nFeatured Post\nTurn Every Insurance Customer Interaction into Smarter Decisions\nProducts\nToggle Navigation\nProducts\nEnterprise Rating Engine\nPricing\nUnderwriting\nCustomer Engagement\nFeatured Capabilities\nEarnix Copilot\nFiling Accelerator\nEarnix Price-It for Guid",
-        "reason": "Fails target role check: Automation Engineering is a software development/testing related role, excluded under Software Development or not listed in target roles.",
-        "failed_checks": [
-          "is_target_role"
-        ]
-      },
-      {
-        "company": "IBM",
-        "title": "Research LLM Adapters for Agentic Workflows- MSC/PHD Student Position- Research Lab Internship Be'Er Sheva, IL",
-        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=141838&source=WEB_Search_NA",
-        "location": "Be'Er Sheva, Israel",
-        "experience": "MSC/PHD Student Position",
-        "text_snippet": "At IBM Research, you will work alongside experienced researchers on real technological challenges at the cutting edge of AI. You'll gain hands-on experience, build in-demand technical and professional skills, and contribute to meaningful projects in a collaborative, team-based environment.\n\n We are seeking a student to join the IBM Research lab in Beer Sheva and help us build the next generation of AI: Granite Switch. Build AI models like you build software.\n\n Our work is open source: [1] https://github.com/generative-computing/granite-switch\n\n In this role, you will train and evaluate LLM ada",
-        "reason": "Fails target role check: Research LLM Adapters / Deep Learning / Software Development is excluded under Software Development and does not match target business/operations/industrial engineering/data roles.",
+        "company": "Mobileye",
+        "title": "Production Worker",
+        "url": "https://jobs.eu.lever.co/mobileye/9d4bd6c6-0545-46d9-ae8e-9cac047c5063",
+        "location": "Jerusalem, Israel",
+        "experience": "Entry level / production worker role requiring precision and mechanics knowledge, no minimum years of experience stated.",
+        "text_snippet": "The NPI team of the IMS operations department works on transferring products from NPI to mass production alongside the local on-site production.\nThe team is looking for a driven and motivated Production worker to support the teams production activity.\n\\n\nWhat will your job look like?\nRunning circuit boards on testers and diagnosing board failures.\nMechanical units assembling.\nProduct packaging.\nAll you need is:\nDeep knowledge in SolidWorks and mechanics designs.\nPrecision and thoroughness.\nWillingness to work overtime when necessary.\nGood interpersonal skills and teamwork.\nNice to have:\nPrevio",
+        "reason": "Production Worker is an operations/manufacturing role but does not match any of the configured target roles (e.g., Operations/Supply Chain management vs physical assembly/testing floor work).",
         "failed_checks": [
           "is_target_role"
         ]
       }
     ],
-    "conclusions": "ריצת הזחילה מצביעה על צווארי בקבוק משמעותיים: כ-63 כשלונות סריקה (בעיקר שגיאות 403 וחסמי SPA) מונעים הגעה למשרות פוטנציאליות. בנוסף, מנגנון הסינון פסל 178 משרות עקב ניסיון גבוה ו-93 עקב מיקום, אך חלק מהמשרות שאושרו על ידי ה-AI (כמו פיתוח אוטומציה ומחקר LLM) אינן תואמות בפועל את תפקידי היעד או נופלות תחת ההחרגות.",
+    "conclusions": "ריצת הזחילה סבלה מכמות כישלונות גבוהה בטעינת עמודים (82 כישלונות, בעיקר שגיאות 403 ו-SPA) המונעת גישה למשרות פוטנציאליות. כמו כן, מנגנון סינון ה-AI אישר משרה אחת שאינה תואמת את רשימת התפקידים המוגדרת (Production Worker).",
     "recommendations": [
-      "יש לשפר את התמיכה באתרים המבוססים על טכנולוגיית SPA (כגון Amazon ו-Elbit) כדי לצמצם את 7 כשלונות ה-SPA ו-25 שגיאות ה-403 שנצפו בנתונים.",
-      "יש להדק את בקרת האיכות של מודל ה-AI עבור משרות מאושרות, שכן חלק מהמשרות שאושרו (לדוגמה Automation Engineer ו-Research LLM) שייכות לתחומי פיתוח תוכנה מוחרגים ואינן תואמות את תפקידי היעד המוגדרים.",
-      "מומלץ לבדוק ולהרחיב את שער זיהוי המיקום (Location Gate) כדי למנוע פסילה שגויה של משרות רלוונטיות בישראל עקב זיהוי שגוי של מחרוזות מיקום ב-DOM."
+      "יש לשפר את מנגנון הטיפול בעמודי SPA ובשגיאות 403 (כגון שילוב Playwright כברירת מחדל או הוספת User-Agent מתאים) כדי להקטין את 82 כישלונות הגרוטאות שנרשמו.",
+      "יש להדק את הנחיות ה-Prompt ל-AI כדי למנוע אישור משרות רצפה/ייצור (כמו Production Worker) שאינן נופלות תחת תפקידי הניהול, הנתונים או ההנדסה המוגדרים.",
+      "מומלץ להרחיב את השימוש ב-Playwright עבור אתרים דינמיים, שכן דווחו מספר מקרים של כשלונות טעינה באתרים מרכזיים עקב בעיות עיבוד צד-לקוח."
     ],
     "second_judge": [
       {
@@ -295,7 +269,7 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Meets all criteria: specific PMO role in Jerusalem, matches target roles, entry-level/not specified YOE fits 0-2 range, and location is in Israel."
+        "reason": "Yield Data Analysis Engineer at Intel matches Data Analyst / Industrial Engineering targets, requires 0-2 years experience, is located in Kiryat Gat, Israel, and is a specific vacancy."
       },
       {
         "job_index": 2,
@@ -304,546 +278,21 @@
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": false,
-        "reason": "Fails target role check: Automation Engineering is a software development/testing related role, excluded under Software Development or not listed in target roles."
+        "reason": "Production Worker is an operations/manufacturing role but does not match any of the configured target roles (e.g., Operations/Supply Chain management vs physical assembly/testing floor work)."
       },
       {
         "job_index": 3,
-        "is_single_specific_job": true,
-        "is_target_role": false,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": false,
-        "reason": "Fails target role check: Research LLM Adapters / Deep Learning / Software Development is excluded under Software Development and does not match target business/operations/industrial engineering/data roles."
-      },
-      {
-        "job_index": 4,
         "is_single_specific_job": true,
         "is_target_role": true,
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": true,
-        "reason": "Meets all criteria: Quality Control / Operations role in Jerusalem, matches target roles (Operations / Production Planning), entry-level practical engineer, and location is in Israel."
+        "reason": "Product Data Scientist - Product Builder at Guesty matches Data Analyst / Product Operations targets, is located in Israel, has no senior requirements restricting 0-2 YOE, and is a valid specific vacancy."
       }
     ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-27T10:10:22.570565+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 295,
-        "failed_scrapes": 63,
-        "scrape_methods": {
-          "ats_api": 25,
-          "html": 267,
-          "playwright": 3,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 23,
-          "Network exception: ConnectionError": 6,
-          "SPA": 7,
-          "LinkedIn": 6,
-          "429": 8,
-          "Network exception: SSLError": 2,
-          "HTTP error 247": 1,
-          "HTTP error 400": 1,
-          "Timeout": 6,
-          "404": 1,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": [
-          {
-            "name": "Papaya Global",
-            "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz"
-          }
-        ]
-      },
-      "filtering": {
-        "candidate_links_found": 496,
-        "unseen_candidates": 461,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 177,
-        "rejected_location_gate": 93,
-        "rejected_closed_posting": 2,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "Buildots",
-          "title": "Schedule Integration Specialist Full-time London, UK Read more",
-          "page_location": "London, GB",
-          "url": "https://buildots.com/careers/E7.67A/"
-        },
-        {
-          "company": "Connecteam",
-          "title": "Business Operations Specialist",
-          "page_location": "New Jersey, USA",
-          "url": "https://connecteam.com/careers/6286161004"
-        },
-        {
-          "company": "EY ISRAEL",
-          "title": "Learn about AI-empowered career experiences at EY",
-          "page_location": "Select your locationLocal sites / Select your location",
-          "url": "https://www.ey.com/en_gl/careers/ai"
-        },
-        {
-          "company": "Fullpath",
-          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
-          "page_location": "Location Type (from Google maps) / Country/Region",
-          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
-        },
-        {
-          "company": "intuit",
-          "title": "Hiring Process",
-          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
-          "url": "https://www.intuit.com/careers/hiring-process/"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "matched_phrase": "3+ years of",
-          "url": "https://alice.io/positions/position-89_579"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Child Safety Researcher",
-          "matched_phrase": "Minimum 5 years of",
-          "url": "https://alice.io/positions/position-38_576"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "matched_phrase": "5+ years",
-          "url": "https://alice.io/positions/position-fe_474"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher",
-          "matched_phrase": "5+ years of hands-on",
-          "url": "https://alice.io/positions/position-8c_47a"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Amazon",
-          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/open-positions",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Gavish",
-          "url": "https://gavish.com/careers/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Kendago",
-          "url": "https://www.kendago.com/career/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 24,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "Daylight",
-            "title": "Finance Operations Specialist",
-            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4523981009",
-            "location": "Tel Aviv",
-            "experience": "2–4 years of experience (falls within allowed range since minimum is <= 2)",
-            "text_snippet": "<div class=\"content-intro\"><p>Daylight combines an AI-native security platform with human security expertise to detect, investigate, and respond to cyber threats. Its agents and security engineers work within each customer’s environment, adapting to their systems, workflows, and priorities to deliver security operations that fit how their teams work. Customers can choose a fully managed, co-managed, or forward-deployed model, scaling security operations without taking on more tools or operational overhead. To date, Daylight has raised $120 million from Goldman Sachs Alternatives, Bain Capital,"
-          },
-          {
-            "company": "high lander",
-            "title": "Operations Specialist",
-            "url": "https://www.highlander.io/operations-specialist",
-            "location": "Tel-Aviv",
-            "experience": "No prior experience explicitly required, nice to have background in operations/business analysis",
-            "text_snippet": "Operations Specialist | High Lander\ntop of page\nBook a Demo >\nOperations Specialist\nLocation: Tel-Aviv (Full-time,\nHybrid\nWe Are Hiring\nWe’re looking for a sharp, AI-native Operations Specialist who enjoys ownership, solving problems, and making things happen.\nYou’ll take ownership across finance, legal, compliance and company operations, with room to solve complex problems and build better ways of working.\nYou’re curious, resourceful, and driven to build. You think critically and leverage AI to take on unfamiliar work. You enjoy learning new things and finding ways to improve. Taking ownershi"
-          },
-          {
-            "company": "Amarel",
-            "title": "מפתח/ת תרחישים ומפעיל/ת מערכות אימון מבוססות AI",
-            "url": "https://www.amarel.net/careers1/%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-%d7%aa%d7%a8%d7%97%d7%99%d7%a9%d7%99%d7%9d-%d7%95%d7%9e%d7%a4%d7%a2%d7%99%d7%9c-%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%90%d7%99%d7%9e%d7%95%d7%9f-%d7%9e%d7%91/",
-            "location": "Israel",
-            "experience": "Suitable for students, entry level, no prior experience requirement listed",
-            "text_snippet": "מפתח/ת תרחישים ומפעיל/ת מערכות אימון מבוססות AI - אמרל\nGDPR Cookie Banner\nWe are using cookies to give you the best experience on our website.\nYou can find out more about which cookies we are using or switch them off in\nsettings\nAccept\nדלג לתוכן\nדף הבית\nאודות\nשירותים\nתיעוד ניהול ופיתוח ידע\nאימונים ומערכות אימון\nאחזקת מערכות\nושירות לקוח\nאינטגרציה וניסויים\nשירותי הנדסה\nקריירה\nקריירה\nמשרות פתוחות\nמשרות סטודנטים\nבלוג\nצור קשר\nכניסת עובדים\nדף הבית\nאודות\nשירותים\nקריירה\nקריירה\nמשרות פתוחות\nמשרות סטודנטים\nבלוג\nצור קשר\nכניסת עובדים\nמפתח/ת תרחישים ומפעיל/ת מערכות אימון מבוססות AI\nמפתח/ת תרחישים ומפעיל/ת "
-          },
-          {
-            "company": "Humanz",
-            "title": "Billing Operations Specialist",
-            "url": "https://apply.workable.com/j/F064BF5B9E",
-            "location": "Ramat Gan",
-            "experience": "No prior experience is required - entry level billing operations",
-            "text_snippet": "We Are\nhttps://youtu.be/qnGZPcqK_H4\nHumanz is a leading startup in the creator economy space, transforming the way brands and influencers collaborate worldwide. Our fast-growing team manages all Israeli clients and supports the company’s continued growth.\nOverview\nWe are seeking a detail-oriented and motivated Billing Specialist to join our finance team .\nThis role is responsible for managing billing and collection processes, maintaining direct communication with suppliers and clients, and supporting financial operations across the company. No prior experience is required - this is a great opp"
-          },
-          {
-            "company": "ICL Group",
-            "title": "מהנדס/ת תהליך מתחיל/ה לאתרי החברה",
-            "url": "https://careers.icl-group.com/job/%D7%9E%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%AA%D7%94%D7%9C%D7%99%D7%9A-%D7%9E%D7%AA%D7%97%D7%99%D7%9C%D7%94-%D7%9C%D7%90%D7%AA%D7%A8%D7%99-%D7%94%D7%97%D7%91%D7%A8%D7%94/1380345157/",
-            "location": "דרום הארץ, ישראל",
-            "experience": "מתחיל/ה (entry level / 0-2 YOE)",
-            "text_snippet": "מהנדס/ת תהליך מתחיל/ה לאתרי החברה פרטי משימה | ICL Group\nהמשך השימוש והניווט באתר אינטרנט זה מהווה הסכמה מצדך לשימוש בקובצי Cookie.\nסגור\nדלג לתוכן הראשי\nמי אנחנו\nתהליך הגיוס שלנו\nאתר החברה\nDeutsch (Deutschland)\nEnglish (United Kingdom)\nEnglish (United States)\nEspañol (España)\nFrançais (France)\nעִבְרִית (יִשְׂרָאֵל)\nPortuguês (Brasil)\nהצג פרופיל\nהתחברות עובדים\nמי אנחנו\nתהליך הגיוס שלנו\nאתר החברה\nDeutsch (Deutschland)\nEnglish (United Kingdom)\nEnglish (United States)\nEspañol (España)\nFrançais (France)\nעִבְרִית (יִשְׂרָאֵל)\nPortuguês (Brasil)\nהצג פרופיל\nהתחברות עובדים\nDeutsch (Deutschland)\nEnglish"
-          },
-          {
-            "company": "ICL Group",
-            "title": "מהנדס/ת תהליך למפעל זרחתית באתר רותם",
-            "url": "https://careers.icl-group.com/job/Dimona-%D7%9E%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%AA%D7%94%D7%9C%D7%99%D7%9A-%D7%9C%D7%9E%D7%A4%D7%A2%D7%9C-%D7%96%D7%A8%D7%97%D7%AA%D7%99%D7%AA-%D7%91%D7%90%D7%AA%D7%A8-%D7%A8%D7%95%D7%AA%D7%9D/1359347357/",
-            "location": "Dimona, IL",
-            "experience": "מתחיל/ה / בוגר/ת תואר ראשון (entry level / 0-2 YOE)",
-            "text_snippet": "מהנדס/ת תהליך למפעל זרחתית באתר רותם פרטי משימה | ICL Group\nהמשך השימוש והניווט באתר אינטרנט זה מהווה הסכמה מצדך לשימוש בקובצי Cookie.\nסגור\nדלג לתוכן הראשי\nמי אנחנו\nתהליך הגיוס שלנו\nאתר החברה\nDeutsch (Deutschland)\nEnglish (United Kingdom)\nEnglish (United States)\nEspañol (España)\nFrançais (France)\nעִבְרִית (יִשְׂרָאֵל)\nPortuguês (Brasil)\nהצג פרופיל\nהתחברות עובדים\nמי אנחנו\nתהליך הגיוס שלנו\nאתר החברה\nDeutsch (Deutschland)\nEnglish (United Kingdom)\nEnglish (United States)\nEspañol (España)\nFrançais (France)\nעִבְרִית (יִשְׂרָאֵל)\nPortuguês (Brasil)\nהצג פרופיל\nהתחברות עובדים\nDeutsch (Deutschland)\nEngl"
-          },
-          {
-            "company": "Logica-it",
-            "title": "מפתח/ת תוכנה",
-            "url": "https://logica-it.com/jobs/22148308/",
-            "location": "ירושלים, Israel",
-            "experience": "Academic studies towards a Bachelor's degree from 2nd year onwards, or equivalent technological training/military unit experience",
-            "text_snippet": "הזדמנות להצטרף לתפקיד מפתח תוכנה העוסק בפיתוח ובפתרונות מידע ונתונים.\nמה בתפקיד?\nפיתוח תוכנה ויישום פתרונות בתחום מערכות המידע.\nעבודה עם נתונים, דוחות וכלי BI.\nתכנון ובנייה של תהליכי ETL ומודלים אנליטיים.\nדרישות חובה\nניסיון עדכני בתפקיד מפתח תוכנה, מהנדס/ת תוכנה, מתכנת/ת, מפתח/ת אפליקציות או תוכניתן/ית.\nלימודים אקדמיים לתואר ראשון במדעי המחשב או בהנדסת תוכנה, החל משנה ב׳ ומעלה, או הכשרה טכנולוגית שקולה.\nאפשרות להכרה גם בתואר רלוונטי אחר, הנדסאות מחשבים או טכנולוגיה, קורסים מתקדמים במערכות מידע או ניסיון טכנולוגי ביחידה טכנולוגית.\nיתרון משמעותי\nניסיון בכתיבת שאילתות SQL ובאופטימיזציית ביצועים.\n"
-          },
-          {
-            "company": "nice",
-            "title": "Finance Applications Analyst Israel - Raanana",
-            "url": "https://boards.eu.greenhouse.io/nice/jobs/5044893101?gh_jid=5044893101",
-            "location": "Raanana",
-            "experience": "1+ years of experience in corporate finance or accounting",
-            "text_snippet": "Job Application for Finance Applications Analyst at NICE\nBack to jobs\nFinance Applications Analyst\nIsrael - Raanana\nApply\nAt NiCE, we don’t limit our challenges. We challenge our limits. Always. We’re ambitious. We’re game changers. And we play to win. We set the highest standards and execute beyond them. And if you’re like us, we can offer you the ultimate career opportunity that will light a fire within you.\nSo, what’s the role all about?\nNiCE is looking for a Finance Applications Analyst to join our Finance Systems team. In this role, you will apply your accounting and finance knowledge, wi"
-          },
-          {
-            "company": "Pagaya",
-            "title": "Production Analyst Auto Credit IL, Tel Aviv",
-            "url": "https://job-boards.greenhouse.io/pagayais/jobs/8198803003",
-            "location": "Tel Aviv",
-            "experience": "2 years of proven track record required, which fits the 0-2 YOE range.",
-            "text_snippet": "Job Application for Production Analyst at Pagaya Israel\nProduction Analyst\nTel Aviv, Israel\nApply\nAbout Pagaya\nPagaya is a global technology company making life-changing financial products and services available to more people nationwide, as it reshapes the financial services ecosystem. By using machine learning, a vast data network and a sophisticated AI-driven approach, Pagaya provides comprehensive consumer credit and residential real estate solutions for its partners, their customers, and investors. Its proprietary API and capital solutions integrate into its network of partners to deliver"
-          },
-          {
-            "company": "Pagaya",
-            "title": "Production Analyst",
-            "url": "https://job-boards.greenhouse.io/pagayais/jobs/8198803003",
-            "location": "Tel Aviv",
-            "experience": "2 years of proven track record required, which fits the 0-2 YOE range.",
-            "text_snippet": "Job Application for Production Analyst at Pagaya Israel\nProduction Analyst\nTel Aviv, Israel\nApply\nAbout Pagaya\nPagaya is a global technology company making life-changing financial products and services available to more people nationwide, as it reshapes the financial services ecosystem. By using machine learning, a vast data network and a sophisticated AI-driven approach, Pagaya provides comprehensive consumer credit and residential real estate solutions for its partners, their customers, and investors. Its proprietary API and capital solutions integrate into its network of partners to deliver"
-          },
-          {
-            "company": "opisoft",
-            "title": "Implementation Specialist",
-            "url": "https://opisoft.com/career/implementation-specialist/",
-            "location": "מרכז הארץ",
-            "experience": "שנה ניסיון בתפקיד רפרנט/ית מערכת / הטמעת מערכות",
-            "text_snippet": "ארגון רפואי באזור המרכז מגייס רפרנט/ית מערכת להובלת פרויקטי הטמעה.\nהתפקיד משלב עבודה עם לקוחות פנים־ארגוניים וגורמים עסקיים, זיהוי צרכים ותרגומם לדרישות מערכת ולמסמכי אפיון. במסגרת התפקיד, הובלת פרויקטי הטמעה מקצה לקצה — משלב הבנת הצרכים והגדרת הפתרון ועד ליישום בפועל, לצד ליווי ומתן מענה שוטף לאורך חיי הפרויקט.\n– שנה ניסיון בתפקיד רפרנט/ית מערכת / הטמעת מערכות\n– יכולת עבודה טכנית\n– אוריינטציה שירותית ויכולת עבודה מול לקוחות\n– ניסיון בעבודה עם מערכות מידע וכתיבת מסמכי אפיון"
-          },
-          {
-            "company": "Voyantis",
-            "title": "Data Operations Student - Nights & Weekend shifts Tel Aviv, Israel Apply Now",
-            "url": "https://www.comeet.com/jobs/voyantis/86.00B/data-operations-student---nights--weekend-shifts/15.C61",
-            "location": "Tel Aviv",
-            "experience": "Entry-level student position (0-2 YOE)",
-            "text_snippet": "Data Operations Student - Nights & Weekend shifts at Voyantis\nVoyantis\nAll Jobs\nData Operations Student - Nights & Weekend shifts\nData\nTel Aviv, Israel\nEntry-level\nFull-time\nDescription\nWe are looking for a talented\nData Operations student\nto join our Data team!\nIn this role, you will play a vital role in monitoring system performance and ensuring smooth operations. You will be responsible for flagging and solving incidents, prioritizing issues, and collaborating with R&D, Delivery, and Customer Partner teams\nThe role includes, 2-3 shifts a week, including nights shifts & weekends.\nAbout Us\nVo"
-          },
-          {
-            "company": "wolt",
-            "title": "Operations Associate, Trust and Safety Operations Full-time Ramat Gan, Israel",
-            "url": "https://careers.wolt.com/en/jobs/1/8443149",
-            "location": "Ramat Gan",
-            "experience": "Entry level / Customer service experience required",
-            "text_snippet": "About Wolt\nAt Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we’re building the delivery of (almost) everything and you’ll find us in over 500 cities in 30 countries around the world. In 2022 we joined forces with DoorDash and together we keep on dreaming big and expanding across the globe.\nWorking at Wolt isn’t always easy, but it’s definitely exciting. Here you’ll learn more, build more, and ship more than in most other companies. You’ll be challenged a lot, but also have a lot of"
-          },
-          {
-            "company": "wolt",
-            "title": "Trust and Safety Associate Operations Part-time Ramat Gan, Israel",
-            "url": "https://careers.wolt.com/en/jobs/1/8173457",
-            "location": "Tel Aviv",
-            "experience": "Entry level / Customer service experience required",
-            "text_snippet": "About Wolt\nAt Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we’re building the delivery of (almost) everything and you’ll find us in over 500 cities in 30 countries around the world. In 2022 we joined forces with DoorDash and together we keep on dreaming big and expanding across the globe.\nWorking at Wolt isn’t always easy, but it’s definitely exciting. Here you’ll learn more, build more, and ship more than in most other companies. You’ll be challenged a lot, but also have a lot of"
-          },
-          {
-            "company": "Materialspace",
-            "title": "Operations Lead (Entry Level) Operations Israel Entry Level View role",
-            "url": "https://materialspace.io/careers/operations-lead",
-            "location": "Israel",
-            "experience": "Entry level Operations Lead role matching 0-2 YOE criteria.",
-            "text_snippet": "Operations Lead (Entry Level) – Materialspace\nSkip to main content\nMeet your AI Partner at KBIS 2027 · Feb 2–4 · Booth SL5163\nBook a consultation\nBook a demo\n← All roles\nOperations Lead (Entry Level)\nLocation\nIsrael\nDepartment\nOperations\nSeniority\nEntry Level\nJoin our team!\nApply now\nWe’re looking for a highly organized and driven Operations Lead (Entry Level) to take ownership of our product data and help power our AI systems. In this role, you’ll review, clean, and structure data while working closely with Product, AI, Operations, and Customer Success teams to ensure accuracy and reliability"
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher (UK)",
-            "url": "https://alice.io/positions/position-89_579",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Child Safety Researcher",
-            "url": "https://alice.io/positions/position-38_576",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Full-stack Engineer",
-            "url": "https://alice.io/positions/position-fe_474",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher",
-            "url": "https://alice.io/positions/position-8c_47a",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-          },
-          {
-            "company": "apple",
-            "title": "Firmware Bluetooth Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "ASIC Logic Design Engineer for Wireless Group",
-            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-          },
-          {
-            "company": "apple",
-            "title": "Machine Learning Data Researcher - Q",
-            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          }
-        ],
-        "final_approved_count": 13
-      },
-      "demoted_false_positives": [
-        {
-          "company": "Amarel",
-          "title": "מפתח/ת תרחישים ומפעיל/ת מערכות אימון מבוססות AI",
-          "url": "https://www.amarel.net/careers1/%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-%d7%aa%d7%a8%d7%97%d7%99%d7%a9%d7%99%d7%9d-%d7%95%d7%9e%d7%a4%d7%a2%d7%99%d7%9c-%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%90%d7%99%d7%9e%d7%95%d7%9f-%d7%9e%d7%91/",
-          "location": "Israel",
-          "experience": "Suitable for students, entry level, no prior experience requirement listed",
-          "text_snippet": "מפתח/ת תרחישים ומפעיל/ת מערכות אימון מבוססות AI - אמרל\nGDPR Cookie Banner\nWe are using cookies to give you the best experience on our website.\nYou can find out more about which cookies we are using or switch them off in\nsettings\nAccept\nדלג לתוכן\nדף הבית\nאודות\nשירותים\nתיעוד ניהול ופיתוח ידע\nאימונים ומערכות אימון\nאחזקת מערכות\nושירות לקוח\nאינטגרציה וניסויים\nשירותי הנדסה\nקריירה\nקריירה\nמשרות פתוחות\nמשרות סטודנטים\nבלוג\nצור קשר\nכניסת עובדים\nדף הבית\nאודות\nשירותים\nקריירה\nקריירה\nמשרות פתוחות\nמשרות סטודנטים\nבלוג\nצור קשר\nכניסת עובדים\nמפתח/ת תרחישים ומפעיל/ת מערכות אימון מבוססות AI\nמפתח/ת תרחישים ומפעיל/ת ",
-          "reason": "Title 'מפתח/ת תרחישים ומפעיל/ת מערכות אימון מבוססות AI' corresponds to scenario developer and simulation operator, which does not match target roles and falls under excluded software development/technical support.",
-          "failed_checks": [
-            "is_target_role"
-          ]
-        },
-        {
-          "company": "Logica-it",
-          "title": "מפתח/ת תוכנה",
-          "url": "https://logica-it.com/jobs/22148308/",
-          "location": "ירושלים, Israel",
-          "experience": "Academic studies towards a Bachelor's degree from 2nd year onwards, or equivalent technological training/military unit experience",
-          "text_snippet": "הזדמנות להצטרף לתפקיד מפתח תוכנה העוסק בפיתוח ובפתרונות מידע ונתונים.\nמה בתפקיד?\nפיתוח תוכנה ויישום פתרונות בתחום מערכות המידע.\nעבודה עם נתונים, דוחות וכלי BI.\nתכנון ובנייה של תהליכי ETL ומודלים אנליטיים.\nדרישות חובה\nניסיון עדכני בתפקיד מפתח תוכנה, מהנדס/ת תוכנה, מתכנת/ת, מפתח/ת אפליקציות או תוכניתן/ית.\nלימודים אקדמיים לתואר ראשון במדעי המחשב או בהנדסת תוכנה, החל משנה ב׳ ומעלה, או הכשרה טכנולוגית שקולה.\nאפשרות להכרה גם בתואר רלוונטי אחר, הנדסאות מחשבים או טכנולוגיה, קורסים מתקדמים במערכות מידע או ניסיון טכנולוגי ביחידה טכנולוגית.\nיתרון משמעותי\nניסיון בכתיבת שאילתות SQL ובאופטימיזציית ביצועים.\n",
-          "reason": "Title is 'מפתח/ת תוכנה' (Software Developer), which strictly violates config.excluded_roles ('Software Development').",
-          "failed_checks": [
-            "is_target_role"
-          ]
-        }
-      ],
-      "conclusions": "מערכת הזחילה סובלת מכשלים תפעוליים משמעותיים: 63 כשלונות גירוד (מתוכם 23 שגיאות 403 ו-8 שגיאות 429) מעידים על חסימות בוטים וחוסר התאמת User-Agent. בנוסף, 93 משרות נדחו בשער המיקום (כפי שמוצג בדוגמאות כמו Buildots בלונדון ו-Connecteam בניו ג'רזי), ו-177 משרות נדחו בשער הניסיון עקב דרישת מינימום מעל שנתיים. ישנן גם נפילות SPA (כגון Amazon ו-Elbit) שאינן מניבות קישורים כלל.",
-      "recommendations": [
-        "יש לשפר את מנגנון סינון המיקום המוקדם כדי למנוע הכללת משרות מחוץ לישראל (כגון London ו-New Jersey שהופיעו ב-location_rejected_sample) לפני השלב הסופי.",
-        "יש לטפל ב-23 שגיאות 403 וב-8 שגיאות 429 (Rate Limiting) באמצעות החלפת פרוקסי, רוטציה של IP והתאמת כותרות ה-User-Agent.",
-        "יש להוסיף תמיכת Playwright או מנגנון עיבוד מתקדם לאתרי SPA שנכשלו (כגון Amazon ו-Elbit Systems) כדי לאסוף בהם קישורי משרות.",
-        "יש לעדכן את מסנן התפקידים כך שיזהה ויסנן אוטומטית משרות פיתוח תוכנה טהורות (כגון 'מפתח/ת תוכנה') שזלגו לרשימת המאושרות."
-      ],
-      "second_judge": [
-        {
-          "job_index": 1,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Finance Operations Specialist matches target roles (Operations), location is Tel Aviv (Israel), and experience requirement (2-4 years with min <=2) meets config constraints."
-        },
-        {
-          "job_index": 2,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Operations Specialist matches target roles (Operations), location is Tel-Aviv, and no prior experience is required (0-2 YOE)."
-        },
-        {
-          "job_index": 3,
-          "is_single_specific_job": true,
-          "is_target_role": false,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "Title 'מפתח/ת תרחישים ומפעיל/ת מערכות אימון מבוססות AI' corresponds to scenario developer and simulation operator, which does not match target roles and falls under excluded software development/technical support."
-        },
-        {
-          "job_index": 4,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Billing Operations Specialist matches target roles (Operations), location is Ramat Gan (Israel), and explicitly states no prior experience is required."
-        },
-        {
-          "job_index": 5,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "מהנדס/ת תהליך מתחיל/ה matches Industrial Engineering and Management, location is in Israel, and is an entry-level position (0-2 YOE)."
-        },
-        {
-          "job_index": 6,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "מהנדס/ת תהליך למפעל זרחתית matches Industrial Engineering and Management, location is Dimona, Israel, and is an entry-level position."
-        },
-        {
-          "job_index": 7,
-          "is_single_specific_job": true,
-          "is_target_role": false,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "Title is 'מפתח/ת תוכנה' (Software Developer), which strictly violates config.excluded_roles ('Software Development')."
-        },
-        {
-          "job_index": 8,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Finance Applications Analyst matches Information Systems / Business Analyst roles, location is Raanana (Israel), and requires 1+ years of experience."
-        },
-        {
-          "job_index": 9,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Production Analyst matches Data Analyst / Operations, location is Tel Aviv, and requires 2 years of experience."
-        },
-        {
-          "job_index": 10,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Production Analyst (duplicate entry) matches Data Analyst / Operations, location is Tel Aviv, with 2 years required experience."
-        },
-        {
-          "job_index": 11,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Implementation Specialist matches ERP Implementation / Information Systems, location is 'מרכז הארץ' (Israel), and requires 1 year of experience."
-        },
-        {
-          "job_index": 12,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Data Operations Student matches Data Analyst / Operations roles, location is Tel Aviv, and is an entry-level student position."
-        },
-        {
-          "job_index": 13,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Operations Associate, Trust and Safety Operations matches Operations, location is Ramat Gan, and is an entry-level position."
-        },
-        {
-          "job_index": 14,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Trust and Safety Associate Operations matches Operations, location is Ramat Gan/Tel Aviv, and is an entry-level position."
-        },
-        {
-          "job_index": 15,
-          "is_single_specific_job": true,
-          "is_target_role": true,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": true,
-          "reason": "Operations Lead (Entry Level) matches Operations, location is Israel, and explicitly specifies Entry Level seniority."
-        }
-      ],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-27T17:08:54.392189+00:00",
       "status": "completed",
@@ -2169,6 +1618,299 @@
           "is_matching_location": true,
           "approved": true,
           "reason": "Meets all criteria: Quality Control / Operations role in Jerusalem, matches target roles (Operations / Production Planning), entry-level practical engineer, and location is in Israel."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-29T15:25:09.782226+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 276,
+        "failed_scrapes": 82,
+        "scrape_methods": {
+          "ats_api": 25,
+          "html": 249,
+          "playwright": 2,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 26,
+          "SPA": 24,
+          "Network exception: ConnectionError": 5,
+          "LinkedIn": 6,
+          "Network exception: SSLError": 2,
+          "429": 9,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "Timeout": 6,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 431,
+        "unseen_candidates": 374,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 151,
+        "rejected_location_gate": 92,
+        "rejected_closed_posting": 2,
+        "playwright_detail_fetch_cap_hits": 1
+      },
+      "location_rejected_sample": [
+        {
+          "company": "Buildots",
+          "title": "Digital Construction Specialist Full-time London, UK Read more",
+          "page_location": "London, GB",
+          "url": "https://buildots.com/careers/E7.67A/"
+        },
+        {
+          "company": "Connecteam",
+          "title": "Business Operations Specialist",
+          "page_location": "New Jersey, USA",
+          "url": "https://connecteam.com/careers/6286161004"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        },
+        {
+          "company": "intuit",
+          "title": "Hiring Process",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/hiring-process/"
+        },
+        {
+          "company": "intuit",
+          "title": "Software Engineering",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/software-engineering/"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher",
+          "matched_phrase": "5+ years of hands-on",
+          "url": "https://alice.io/positions/position-8c_47a"
+        },
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Amarel",
+          "url": "https://www.amarel.net/careers1/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Bringup",
+          "url": "https://bringup.io/come-work-with-us/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Cato Networks",
+          "url": "https://www.catonetworks.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "co-impact",
+          "url": "https://co-impact.org.il/%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%99%D7%9D/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 17,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "intel",
+            "title": "Yield Data Analysis Engineer",
+            "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Yield-Data-Analysis-Engineer_JR0290319-1",
+            "location": "Kiryat Gat, Israel",
+            "experience": "0-2 years of hands-on experience",
+            "text_snippet": "Job Details:\nJob Description:\nAs a Yield\nData\nAnalysis Engineer, you will play a crucial role in driving advancements in yield improvement and product reliability.\nYour day-to-day responsibilities will involve conducting comprehensive yield and failure analysis to identify root causes and develop innovative solutions to enhance manufacturing processes.\nUsing statistical tools and advanced analytical techniques, you will contribute to improving wafer-level yields for products in development and high-volume manufacturing phases, ensuring operational excellence and efficiency.\nKey Responsibilitie"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Production Worker",
+            "url": "https://jobs.eu.lever.co/mobileye/9d4bd6c6-0545-46d9-ae8e-9cac047c5063",
+            "location": "Jerusalem, Israel",
+            "experience": "Entry level / production worker role requiring precision and mechanics knowledge, no minimum years of experience stated.",
+            "text_snippet": "The NPI team of the IMS operations department works on transferring products from NPI to mass production alongside the local on-site production.\nThe team is looking for a driven and motivated Production worker to support the teams production activity.\n\\n\nWhat will your job look like?\nRunning circuit boards on testers and diagnosing board failures.\nMechanical units assembling.\nProduct packaging.\nAll you need is:\nDeep knowledge in SolidWorks and mechanics designs.\nPrecision and thoroughness.\nWillingness to work overtime when necessary.\nGood interpersonal skills and teamwork.\nNice to have:\nPrevio"
+          },
+          {
+            "company": "Guesty",
+            "title": "Product Data Scientist - Product Builder Israel",
+            "url": "https://www.guesty.com/careers-open-positions/co/israel/08.774/data-scientist-product-builder/",
+            "location": "Israel",
+            "experience": "Not specified for senior level, matches product data science role in Israel",
+            "text_snippet": "About Guesty\nGuesty is the all-in-one platform helping hospitality businesses around the world automate, optimize, and scale their operations. We’re a fast-growing global startup that’s transforming how the industry works — from guest experience to business growth.\nWith a powerful suite of features and integrations with 150+ industry partners — including Airbnb, Vrbo, Booking.com, Expedia, Google Travel, and many more — Guesty empowers property managers to deliver top-tier guest experiences while running more efficient, data-driven operations.\nWe’re proud to have over 900+ team members across "
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher",
+            "url": "https://alice.io/positions/position-8c_47a",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "apple",
+            "title": "CAD Software Developer Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR",
+            "location": "Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 7+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Machine Learning Data Researcher - Q",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          }
+        ],
+        "final_approved_count": 2
+      },
+      "demoted_false_positives": [
+        {
+          "company": "Mobileye",
+          "title": "Production Worker",
+          "url": "https://jobs.eu.lever.co/mobileye/9d4bd6c6-0545-46d9-ae8e-9cac047c5063",
+          "location": "Jerusalem, Israel",
+          "experience": "Entry level / production worker role requiring precision and mechanics knowledge, no minimum years of experience stated.",
+          "text_snippet": "The NPI team of the IMS operations department works on transferring products from NPI to mass production alongside the local on-site production.\nThe team is looking for a driven and motivated Production worker to support the teams production activity.\n\\n\nWhat will your job look like?\nRunning circuit boards on testers and diagnosing board failures.\nMechanical units assembling.\nProduct packaging.\nAll you need is:\nDeep knowledge in SolidWorks and mechanics designs.\nPrecision and thoroughness.\nWillingness to work overtime when necessary.\nGood interpersonal skills and teamwork.\nNice to have:\nPrevio",
+          "reason": "Production Worker is an operations/manufacturing role but does not match any of the configured target roles (e.g., Operations/Supply Chain management vs physical assembly/testing floor work).",
+          "failed_checks": [
+            "is_target_role"
+          ]
+        }
+      ],
+      "conclusions": "ריצת הזחילה סבלה מכמות כישלונות גבוהה בטעינת עמודים (82 כישלונות, בעיקר שגיאות 403 ו-SPA) המונעת גישה למשרות פוטנציאליות. כמו כן, מנגנון סינון ה-AI אישר משרה אחת שאינה תואמת את רשימת התפקידים המוגדרת (Production Worker).",
+      "recommendations": [
+        "יש לשפר את מנגנון הטיפול בעמודי SPA ובשגיאות 403 (כגון שילוב Playwright כברירת מחדל או הוספת User-Agent מתאים) כדי להקטין את 82 כישלונות הגרוטאות שנרשמו.",
+        "יש להדק את הנחיות ה-Prompt ל-AI כדי למנוע אישור משרות רצפה/ייצור (כמו Production Worker) שאינן נופלות תחת תפקידי הניהול, הנתונים או ההנדסה המוגדרים.",
+        "מומלץ להרחיב את השימוש ב-Playwright עבור אתרים דינמיים, שכן דווחו מספר מקרים של כשלונות טעינה באתרים מרכזיים עקב בעיות עיבוד צד-לקוח."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Yield Data Analysis Engineer at Intel matches Data Analyst / Industrial Engineering targets, requires 0-2 years experience, is located in Kiryat Gat, Israel, and is a specific vacancy."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_job": true,
+          "is_target_role": false,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "Production Worker is an operations/manufacturing role but does not match any of the configured target roles (e.g., Operations/Supply Chain management vs physical assembly/testing floor work)."
+        },
+        {
+          "job_index": 3,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Product Data Scientist - Product Builder at Guesty matches Data Analyst / Product Operations targets, is located in Israel, has no senior requirements restricting 0-2 YOE, and is a valid specific vacancy."
         }
       ],
       "audit_status": "completed"
