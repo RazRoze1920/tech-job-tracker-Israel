@@ -1,27 +1,27 @@
 {
   "last_run": {
-    "timestamp": "2026-12-30T14:42:49.512252+00:00",
+    "timestamp": "2026-12-30T21:09:26.364419+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 291,
-      "failed_scrapes": 67,
+      "successful_scrapes": 293,
+      "failed_scrapes": 65,
       "scrape_methods": {
-        "ats_api": 21,
+        "ats_api": 23,
         "html": 268,
         "playwright": 2,
         "unknown": 0
       },
       "failure_breakdown": {
-        "403": 23,
+        "403": 24,
         "Network exception: ConnectionError": 5,
         "SPA": 8,
-        "429": 12,
         "LinkedIn": 6,
+        "429": 11,
         "Network exception: SSLError": 2,
         "HTTP error 247": 1,
         "HTTP error 400": 1,
-        "Timeout": 6,
+        "Timeout": 4,
         "404": 1,
         "HTTP error 491": 1,
         "HTTP error 502": 1
@@ -34,11 +34,11 @@
       ]
     },
     "filtering": {
-      "candidate_links_found": 491,
-      "unseen_candidates": 406,
+      "candidate_links_found": 486,
+      "unseen_candidates": 434,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 153,
-      "rejected_location_gate": 107,
+      "rejected_excessive_min_yoe": 178,
+      "rejected_location_gate": 95,
       "rejected_closed_posting": 2,
       "playwright_detail_fetch_cap_hits": 0
     },
@@ -62,16 +62,16 @@
         "url": "https://www.ey.com/en_gl/careers/ai"
       },
       {
-        "company": "Fullpath",
-        "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
-        "page_location": "Location Type (from Google maps) / Country/Region",
-        "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
-      },
-      {
         "company": "intuit",
         "title": "Hiring Process",
         "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
         "url": "https://www.intuit.com/careers/hiring-process/"
+      },
+      {
+        "company": "intuit",
+        "title": "Software Engineering",
+        "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+        "url": "https://www.intuit.com/careers/teams/software-engineering/"
       }
     ],
     "yoe_rejected_sample": [
@@ -88,12 +88,6 @@
         "url": "https://alice.io/positions/position-38_576"
       },
       {
-        "company": "Alice (Formerly ActiveFence)",
-        "title": "AI Full-stack Engineer",
-        "matched_phrase": "5+ years",
-        "url": "https://alice.io/positions/position-fe_474"
-      },
-      {
         "company": "AI21 Labs",
         "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
         "matched_phrase": "3+ years",
@@ -104,6 +98,12 @@
         "title": "CAD Software Developer Engineer",
         "matched_phrase": "7+ years of",
         "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR"
+      },
+      {
+        "company": "apple",
+        "title": "Firmware Bluetooth Engineer",
+        "matched_phrase": "5+ years of",
+        "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
       }
     ],
     "spa_failures_sample": [
@@ -134,24 +134,24 @@
       }
     ],
     "ai": {
-      "batches_sent": 18,
+      "batches_sent": 20,
       "http_429_count": 0,
       "circuit_breaker_triggered": false,
       "approved_jobs": [
         {
-          "company": "Materialspace",
-          "title": "Junior AI Product Manager Product Tel Aviv, Israel Entry Level View role",
-          "url": "https://materialspace.io/careers/junior-ai-product-manager",
-          "location": "Tel Aviv",
-          "experience": "Entry Level (Junior AI Product Manager), requires technological unit service or one previous technical role.",
-          "text_snippet": "Junior AI Product Manager – Materialspace\nSkip to main content\nMeet your AI Partner at KBIS 2027 · Feb 2–4 · Booth SL5163\nBook a consultation\nBook a demo\n← All roles\nJunior AI Product Manager\nLocation\nTel Aviv, Israel\nDepartment\nProduct\nSeniority\nEntry Level\nJoin our team!\nApply now\nAn entry-level role in product management, working on the latest AI technology.\nAbout Materialspace\nMaterialspace is building the AI operating system for companies that design and build interior spaces. We’re a fast-growing technology startup with over 100 customers across North America, transforming how the indust"
+          "company": "Sygnia",
+          "title": "MXDR Analyst",
+          "url": "https://www.sygnia.co/careers/co/israel/07.F44/soc-analyst/all",
+          "location": "Tel Aviv, Israel",
+          "experience": "At least one year of experience in a SOC/MDR or Managed EDR service",
+          "text_snippet": "Description\nSygnia is the foremost global cyber readiness and response team, applying creative approaches and battle-tested solutions to help organizations beat attackers and stay secure. With a team of deep digital combat, leading-edge, purpose-built technology, and enterprise security specialists, it enables companies to proactively build cyber resilience and defeat attacks within their networks. Sygnia is a trusted advisor and service provider of technology and security teams, executives and boards of leading organizations worldwide. Sygnia supports clients at each stage of their security j"
         },
         {
           "company": "Materialspace",
           "title": "Chief of Staff Operations Israel Entry Level View role",
           "url": "https://materialspace.io/careers/chief-of-staff",
           "location": "Israel",
-          "experience": "Entry Level, recently completed internship at a leading law or accounting firm.",
+          "experience": "Entry level position designed for early-career candidates (recently completed internship at a leading law or accounting firm).",
           "text_snippet": "Chief of Staff – Materialspace\nSkip to main content\nMeet your AI Partner at KBIS 2027 · Feb 2–4 · Booth SL5163\nBook a consultation\nBook a demo\n← All roles\nChief of Staff\nLocation\nIsrael\nDepartment\nOperations\nSeniority\nEntry Level\nJoin our team!\nApply now\nAbout Materialspace\nMaterialspace is building the AI operating system for companies that design and build interior spaces. We’re a fast-growing technology startup with over 100 customers across North America, transforming how the industry operates.\nAbout the role\nWe’re looking for an exceptional early-career candidate to work directly with our"
         }
       ],
@@ -171,14 +171,6 @@
           "location": "Ramat Gan",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "url": "https://alice.io/positions/position-fe_474",
-          "location": "Ramat Gan",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 5+ years"
         },
         {
           "company": "AI21 Labs",
@@ -235,324 +227,61 @@
           "location": "Herzliya",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years of"
+        },
+        {
+          "company": "Baran group",
+          "title": "מהנדס/ת פרויקטים ותשתיות מבנה",
+          "url": "https://www.barangroup.com/?page_id=1722?jobid=2935",
+          "location": "Unspecified",
+          "rejection_stage": "closed_gate",
+          "reason": "Posting closed or page not found"
         }
       ],
       "final_approved_count": 1
     },
     "demoted_false_positives": [
       {
-        "company": "Materialspace",
-        "title": "Chief of Staff Operations Israel Entry Level View role",
-        "url": "https://materialspace.io/careers/chief-of-staff",
-        "location": "Israel",
-        "experience": "Entry Level, recently completed internship at a leading law or accounting firm.",
-        "text_snippet": "Chief of Staff – Materialspace\nSkip to main content\nMeet your AI Partner at KBIS 2027 · Feb 2–4 · Booth SL5163\nBook a consultation\nBook a demo\n← All roles\nChief of Staff\nLocation\nIsrael\nDepartment\nOperations\nSeniority\nEntry Level\nJoin our team!\nApply now\nAbout Materialspace\nMaterialspace is building the AI operating system for companies that design and build interior spaces. We’re a fast-growing technology startup with over 100 customers across North America, transforming how the industry operates.\nAbout the role\nWe’re looking for an exceptional early-career candidate to work directly with our",
-        "reason": "Chief of Staff in Operations does not strictly match any of the configured target roles (such as PMO, Operations management, Supply Chain, etc.) although it is entry-level and located in Israel.",
+        "company": "Sygnia",
+        "title": "MXDR Analyst",
+        "url": "https://www.sygnia.co/careers/co/israel/07.F44/soc-analyst/all",
+        "location": "Tel Aviv, Israel",
+        "experience": "At least one year of experience in a SOC/MDR or Managed EDR service",
+        "text_snippet": "Description\nSygnia is the foremost global cyber readiness and response team, applying creative approaches and battle-tested solutions to help organizations beat attackers and stay secure. With a team of deep digital combat, leading-edge, purpose-built technology, and enterprise security specialists, it enables companies to proactively build cyber resilience and defeat attacks within their networks. Sygnia is a trusted advisor and service provider of technology and security teams, executives and boards of leading organizations worldwide. Sygnia supports clients at each stage of their security j",
+        "reason": "The role MXDR Analyst is in cyber security/SOC, which is not included in the target roles and resembles technical support or software development excluded categories.",
         "failed_checks": [
           "is_target_role"
         ]
       }
     ],
-    "conclusions": "מהניתוח עולה כי מערכת הזחילה סובלת מכשלים טכניים משמעותיים (כגון 67 כשלים ב-סריקה, כולל 23 שגיאות 403 ו-8 שגיאות SPA) שמונעים גישה למשרות רבות. בנוסף, רותקו ונפסלו משרות רבות בשל שערים (כגון 153 בגין ניסיון מקצועי ו-107 בגין מיקום), ובשלב הסינון של ה-AI אושרה משרה אחת שאינה עומדת במדויק בהגדרת תפקידי המטרה (Chief of Staff).",
+    "conclusions": "ריצת הזחילה מציגה שיעור כישלונות גבוה יחסית בטעינת עמודים (65 כישלונות, מתוכם 24 שגיאות 403 ו-8 שגיאות SPA) המעיד על חסימות בוטים או בעיות עיבוד עמודים דינמיים. בנוסף, מנגנון הסינון פספס מספר משרות שגויות כמו MXDR Analyst שאינה תואמת את תפקידי היעד, וסובל מבעיות מיצוי בעמודים דינמיים (כפי שצוין בדגימת ה-SPA).",
     "recommendations": [
-      "טיפול בכשלי ה-SPA ושגיאות ה-403 (כגון ב-Amazon וב-Elbit Systems) באמצעות שיפור יכולות הרינדור של Playwright או עדכון מנגנון ה-User-Agent כדי לצמצם את אובדן המשרות הפוטנציאליות.",
-      "הדקו את בקרת האיכות של מודל ה-AI עבור משרות המאושרות בסבב הראשון, כדי למנוע הכללת משרות כמו Chief ofStaff שאינן תואמות במדויק את רשימת ה-target_roles המוגדרת.",
-      "בדיקה מחודשת של פילטר מיקום המשרות (location_rejected_sample) לוודא שמשרות ישראליות שגויות או משרות עם כתובות בינלאומיות מעורבות לא נדחות בטעות, ולהיפך."
+      "יש לשפר את מנגנון הסינון הסמנטי כך שיפסול משרות אבטחת מידע ו-SOC (דוגמת MXDR Analyst) שאינן נכללות בתפקידי היעד המותרים.",
+      "מומלץ לטפל בכשלונות ה-SPA ושגיאות ה-403 (24 מקרים) באמצעות הוספת מנגנוני Rotating Proxies או שיפור טעינת הדפדפן (Playwright) כדי לצמצם את אובדן החברות.",
+      "נדרש לחקור את בעיות הקישוריות והטיפול בדפי חברות כדוגמת Amazon ו-Elbit שלא החזירו תוצאות כלל תחת מדגם ה-SPA."
     ],
     "second_judge": [
       {
         "job_index": 1,
         "is_single_specific_job": true,
-        "is_target_role": true,
-        "is_matching_yoe": true,
-        "is_matching_location": true,
-        "approved": true,
-        "reason": "Junior AI Product Manager is an entry-level role matching target roles (Product Operations/Product context), located in Tel Aviv, Israel, with 0-2 YOE."
-      },
-      {
-        "job_index": 2,
-        "is_single_specific_job": true,
         "is_target_role": false,
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": false,
-        "reason": "Chief of Staff in Operations does not strictly match any of the configured target roles (such as PMO, Operations management, Supply Chain, etc.) although it is entry-level and located in Israel."
+        "reason": "The role MXDR Analyst is in cyber security/SOC, which is not included in the target roles and resembles technical support or software development excluded categories."
+      },
+      {
+        "job_index": 2,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "Chief of Staff Operations is an entry-level operations role located in Israel, matching target roles and YOE criteria."
       }
     ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-28T17:06:39.712236+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 298,
-        "failed_scrapes": 60,
-        "scrape_methods": {
-          "ats_api": 25,
-          "html": 270,
-          "playwright": 3,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 25,
-          "Network exception: ConnectionError": 5,
-          "SPA": 6,
-          "LinkedIn": 6,
-          "429": 7,
-          "Network exception: SSLError": 2,
-          "HTTP error 247": 1,
-          "HTTP error 400": 1,
-          "Timeout": 3,
-          "404": 1,
-          "HTTP error 491": 1,
-          "HTTP error 500": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": [
-          {
-            "name": "Papaya Global",
-            "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz"
-          }
-        ]
-      },
-      "filtering": {
-        "candidate_links_found": 500,
-        "unseen_candidates": 445,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 180,
-        "rejected_location_gate": 102,
-        "rejected_closed_posting": 2,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "Buildots",
-          "title": "Schedule Integration Specialist Full-time London, UK Read more",
-          "page_location": "London, GB",
-          "url": "https://buildots.com/careers/E7.67A/"
-        },
-        {
-          "company": "Connecteam",
-          "title": "Business Operations Specialist",
-          "page_location": "New Jersey, USA",
-          "url": "https://connecteam.com/careers/6286161004"
-        },
-        {
-          "company": "EY ISRAEL",
-          "title": "Learn about AI-empowered career experiences at EY",
-          "page_location": "Select your locationLocal sites / Select your location",
-          "url": "https://www.ey.com/en_gl/careers/ai"
-        },
-        {
-          "company": "Fullpath",
-          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
-          "page_location": "Location Type (from Google maps) / Country/Region",
-          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
-        },
-        {
-          "company": "intuit",
-          "title": "Hiring Process",
-          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
-          "url": "https://www.intuit.com/careers/hiring-process/"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "matched_phrase": "3+ years of",
-          "url": "https://alice.io/positions/position-89_579"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Child Safety Researcher",
-          "matched_phrase": "Minimum 5 years of",
-          "url": "https://alice.io/positions/position-38_576"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "matched_phrase": "5+ years",
-          "url": "https://alice.io/positions/position-fe_474"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher",
-          "matched_phrase": "5+ years of hands-on",
-          "url": "https://alice.io/positions/position-8c_47a"
-        },
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "Amazon",
-          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Elbit Systems Ltd",
-          "url": "https://elbitsystemscareer.com/jobs/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Haat",
-          "url": "https://careers.haat.delivery/open-positions",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Kendago",
-          "url": "https://www.kendago.com/career/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Ness",
-          "url": "https://www.ness-tech.co.il/careers/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 21,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "co-impact",
-            "title": "סטודנט/ית לשיווק",
-            "url": "https://co-impact.org.il/jobs/5747-2/",
-            "location": "Israel",
-            "experience": "Student marketing/analyst role with no prior experience specified",
-            "text_snippet": "סטודנט/ית לשיווק - קו אימפקט\nדלג לתוכן\nFacebook-f\nInstagram\nYoutube\nLinkedin\nEnglish\nالعربية\nטל: 04-8888974\nדוא\"ל: info@co-impact.org.il\nסטודנט/ית לשיווק\n#5747\nבמסגרת התפקיד\nהיכרות עם מערכות חיצוניות המשקפות את מצב שוק המזון\nריכוז נתונים למצגות שיווקיות אסטרטגיות\nניתוחים שוטפים להבנת זירת התחרות והפעילות המסחרית לפי קטגוריות\nשליפה וריכוז נתונים ממערכות פנימיות וחיצוניות\nבניית דו\"חות\nעלפי דרישה\nלקיחת חלק בניתוח מחקרי שוק וזיהוי מגמות וטרנדים\nפרוייקטים שוטפים על פי דרישה\nדרישות התפקיד\nהשכלה אקדמאית רלוונטית (מנהל עסקים, שיווק, כלכלה )\nאוריינטציה שיווקית וזיקה לעולמות ה-\nיכולת אנליטית\nאנגלית ברמה"
-          },
-          {
-            "company": "ICL Group",
-            "title": "מהנדס/ת אחזקה למפעל הדשנים באתר רותם",
-            "url": "https://careers.icl-group.com/job/Dimona-%D7%9E%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%90%D7%97%D7%96%D7%A7%D7%94-%D7%9C%D7%9E%D7%A4%D7%A2%D7%9C-%D7%94%D7%93%D7%A9%D7%A0%D7%99%D7%9D-%D7%91%D7%90%D7%AA%D7%A8-%D7%A8%D7%95%D7%AA%D7%9D/1377381957/",
-            "location": "Dimona, Israel",
-            "experience": "B.Sc. in Mechanical Engineering required; maintenance experience is preferred but not strictly mandated as a high minimum years requirement.",
-            "text_snippet": "מהנדס/ת אחזקה למפעל הדשנים באתר רותם פרטי משימה | ICL Group\nהמשך השימוש והניווט באתר אינטרנט זה מהווה הסכמה מצדך לשימוש בקובצי Cookie.\nסגור\nדלג לתוכן הראשי\nמי אנחנו\nתהליך הגיוס שלנו\nאתר החברה\nDeutsch (Deutschland)\nEnglish (United Kingdom)\nEnglish (United States)\nEspañol (España)\nFrançais (France)\nעִבְרִית (יִשְׂרָאֵל)\nPortuguês (Brasil)\nהצג פרופיל\nהתחברות עובדים\nמי אנחנו\nתהליך הגיוס שלנו\nאתר החברה\nDeutsch (Deutschland)\nEnglish (United Kingdom)\nEnglish (United States)\nEspañol (España)\nFrançais (France)\nעִבְרִית (יִשְׂרָאֵל)\nPortuguês (Brasil)\nהצג פרופיל\nהתחברות עובדים\nDeutsch (Deutschland)\nEngl"
-          },
-          {
-            "company": "intel",
-            "title": "People and Training Programs Support Student - Kiryat Gat",
-            "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071",
-            "location": "Kiryat Gat, Israel",
-            "experience": "Student position requiring 1.5 years left till graduation.",
-            "text_snippet": "Job Details: Job Description: As part of the job, you will be requested to support the initiation, management and tracking of facilities organization's people and training programs in Kiryat Gat - including: Hiring and integration of new EEs, training programs, employees development programs, fun events, movies creation, HC reports analysis and more. Job will require working with techs, engineers and managers as well as managing good interfaces with HR, finance partners and others. Qualifications: You should be a student for M.B.A. or a MA degree in Organizational Consulting Studies or equival"
-          },
-          {
-            "company": "Mobileye",
-            "title": "NOC Service Analyst (Student Position)",
-            "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
-            "location": "Jerusalem, Israel",
-            "experience": "Student position with no prior experience required",
-            "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve"
-          },
-          {
-            "company": "Logica-it",
-            "title": "מפתח/ת תוכנה",
-            "url": "https://logica-it.com/jobs/22148308/",
-            "location": "ירושלים",
-            "experience": "Accepts students from 2nd year onwards or relevant background without a strict multi-year experience minimum.",
-            "text_snippet": "הזדמנות להצטרף לתפקיד מפתח תוכנה העוסק בפיתוח ובפתרונות מידע ונתונים.\nמה בתפקיד?\nפיתוח תוכנה ויישום פתרונות בתחום מערכות המידע.\nעבודה עם נתונים, דוחות וכלי BI.\nתכנון ובנייה של תהליכי ETL ומודלים אנליטיים.\nדרישות חובה\nניסיון עדכני בתפקיד מפתח תוכנה, מהנדס/ת תוכנה, מתכנת/ת, מפתח/ת אפליקציות או תוכניתן/ית.\nלימודים אקדמיים לתואר ראשון במדעי המחשב או בהנדסת תוכנה, החל משנה ב׳ ומעלה, או הכשרה טכנולוגית שקולה.\nאפשרות להכרה גם בתואר רלוונטי אחר, הנדסאות מחשבים או טכנולוגיה, קורסים מתקדמים במערכות מידע או ניסיון טכנולוגי ביחידה טכנולוגית.\nיתרון משמעותי\nניסיון בכתיבת שאילתות SQL ובאופטימיזציית ביצועים.\n"
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher (UK)",
-            "url": "https://alice.io/positions/position-89_579",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Child Safety Researcher",
-            "url": "https://alice.io/positions/position-38_576",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Full-stack Engineer",
-            "url": "https://alice.io/positions/position-fe_474",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher",
-            "url": "https://alice.io/positions/position-8c_47a",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-          },
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "apple",
-            "title": "Firmware Bluetooth Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "ASIC Logic Design Engineer for Wireless Group",
-            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
-          },
-          {
-            "company": "apple",
-            "title": "Machine Learning Data Researcher - Q",
-            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
-            "location": "Haifa",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          },
-          {
-            "company": "apple",
-            "title": "BT MAC System Engineer",
-            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
-            "location": "Herzliya",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of"
-          }
-        ],
-        "final_approved_count": 5
-      },
-      "demoted_false_positives": [],
-      "conclusions": "",
-      "recommendations": [],
-      "audit_status": "error",
-      "audit_error": "RuntimeError: Gemini API unavailable after maximum retries."
-    },
     {
       "timestamp": "2026-12-29T02:09:09.005036+00:00",
       "status": "completed",
@@ -1748,6 +1477,288 @@
           "is_matching_location": true,
           "approved": false,
           "reason": "Chief of Staff in Operations does not strictly match any of the configured target roles (such as PMO, Operations management, Supply Chain, etc.) although it is entry-level and located in Israel."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-30T21:09:26.364419+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 293,
+        "failed_scrapes": 65,
+        "scrape_methods": {
+          "ats_api": 23,
+          "html": 268,
+          "playwright": 2,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 24,
+          "Network exception: ConnectionError": 5,
+          "SPA": 8,
+          "LinkedIn": 6,
+          "429": 11,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "Timeout": 4,
+          "404": 1,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": [
+          {
+            "name": "Papaya Global",
+            "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 486,
+        "unseen_candidates": 434,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 178,
+        "rejected_location_gate": 95,
+        "rejected_closed_posting": 2,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "Buildots",
+          "title": "Digital Construction Specialist Full-time London, UK Read more",
+          "page_location": "London, GB",
+          "url": "https://buildots.com/careers/E7.67A/"
+        },
+        {
+          "company": "Connecteam",
+          "title": "Business Operations Specialist",
+          "page_location": "New Jersey, USA",
+          "url": "https://connecteam.com/careers/6286161004"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        },
+        {
+          "company": "intuit",
+          "title": "Hiring Process",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/hiring-process/"
+        },
+        {
+          "company": "intuit",
+          "title": "Software Engineering",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/software-engineering/"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "apple",
+          "title": "CAD Software Developer Engineer",
+          "matched_phrase": "7+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR"
+        },
+        {
+          "company": "apple",
+          "title": "Firmware Bluetooth Engineer",
+          "matched_phrase": "5+ years of",
+          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Gavish",
+          "url": "https://gavish.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Kendago",
+          "url": "https://www.kendago.com/career/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 20,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Sygnia",
+            "title": "MXDR Analyst",
+            "url": "https://www.sygnia.co/careers/co/israel/07.F44/soc-analyst/all",
+            "location": "Tel Aviv, Israel",
+            "experience": "At least one year of experience in a SOC/MDR or Managed EDR service",
+            "text_snippet": "Description\nSygnia is the foremost global cyber readiness and response team, applying creative approaches and battle-tested solutions to help organizations beat attackers and stay secure. With a team of deep digital combat, leading-edge, purpose-built technology, and enterprise security specialists, it enables companies to proactively build cyber resilience and defeat attacks within their networks. Sygnia is a trusted advisor and service provider of technology and security teams, executives and boards of leading organizations worldwide. Sygnia supports clients at each stage of their security j"
+          },
+          {
+            "company": "Materialspace",
+            "title": "Chief of Staff Operations Israel Entry Level View role",
+            "url": "https://materialspace.io/careers/chief-of-staff",
+            "location": "Israel",
+            "experience": "Entry level position designed for early-career candidates (recently completed internship at a leading law or accounting firm).",
+            "text_snippet": "Chief of Staff – Materialspace\nSkip to main content\nMeet your AI Partner at KBIS 2027 · Feb 2–4 · Booth SL5163\nBook a consultation\nBook a demo\n← All roles\nChief of Staff\nLocation\nIsrael\nDepartment\nOperations\nSeniority\nEntry Level\nJoin our team!\nApply now\nAbout Materialspace\nMaterialspace is building the AI operating system for companies that design and build interior spaces. We’re a fast-growing technology startup with over 100 customers across North America, transforming how the industry operates.\nAbout the role\nWe’re looking for an exceptional early-career candidate to work directly with our"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "apple",
+            "title": "CAD Software Developer Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR",
+            "location": "Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 7+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Machine Learning Data Researcher - Q",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "Baran group",
+            "title": "מהנדס/ת פרויקטים ותשתיות מבנה",
+            "url": "https://www.barangroup.com/?page_id=1722?jobid=2935",
+            "location": "Unspecified",
+            "rejection_stage": "closed_gate",
+            "reason": "Posting closed or page not found"
+          }
+        ],
+        "final_approved_count": 1
+      },
+      "demoted_false_positives": [
+        {
+          "company": "Sygnia",
+          "title": "MXDR Analyst",
+          "url": "https://www.sygnia.co/careers/co/israel/07.F44/soc-analyst/all",
+          "location": "Tel Aviv, Israel",
+          "experience": "At least one year of experience in a SOC/MDR or Managed EDR service",
+          "text_snippet": "Description\nSygnia is the foremost global cyber readiness and response team, applying creative approaches and battle-tested solutions to help organizations beat attackers and stay secure. With a team of deep digital combat, leading-edge, purpose-built technology, and enterprise security specialists, it enables companies to proactively build cyber resilience and defeat attacks within their networks. Sygnia is a trusted advisor and service provider of technology and security teams, executives and boards of leading organizations worldwide. Sygnia supports clients at each stage of their security j",
+          "reason": "The role MXDR Analyst is in cyber security/SOC, which is not included in the target roles and resembles technical support or software development excluded categories.",
+          "failed_checks": [
+            "is_target_role"
+          ]
+        }
+      ],
+      "conclusions": "ריצת הזחילה מציגה שיעור כישלונות גבוה יחסית בטעינת עמודים (65 כישלונות, מתוכם 24 שגיאות 403 ו-8 שגיאות SPA) המעיד על חסימות בוטים או בעיות עיבוד עמודים דינמיים. בנוסף, מנגנון הסינון פספס מספר משרות שגויות כמו MXDR Analyst שאינה תואמת את תפקידי היעד, וסובל מבעיות מיצוי בעמודים דינמיים (כפי שצוין בדגימת ה-SPA).",
+      "recommendations": [
+        "יש לשפר את מנגנון הסינון הסמנטי כך שיפסול משרות אבטחת מידע ו-SOC (דוגמת MXDR Analyst) שאינן נכללות בתפקידי היעד המותרים.",
+        "מומלץ לטפל בכשלונות ה-SPA ושגיאות ה-403 (24 מקרים) באמצעות הוספת מנגנוני Rotating Proxies או שיפור טעינת הדפדפן (Playwright) כדי לצמצם את אובדן החברות.",
+        "נדרש לחקור את בעיות הקישוריות והטיפול בדפי חברות כדוגמת Amazon ו-Elbit שלא החזירו תוצאות כלל תחת מדגם ה-SPA."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": false,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "The role MXDR Analyst is in cyber security/SOC, which is not included in the target roles and resembles technical support or software development excluded categories."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Chief of Staff Operations is an entry-level operations role located in Israel, matching target roles and YOE criteria."
         }
       ],
       "audit_status": "completed"
